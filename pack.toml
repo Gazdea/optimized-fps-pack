@@ -1,12 +1,12 @@
 name = "Optimized fps 1.21.1"
 author = "Gazdeas"
-version = "1.0.2"
+version = "1.0.3"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "11feed51bee7842186d0edbee8ef7db41b395fd728b701a691ea0fb670b914b9"
+hash = "016dffc86a44f9f032efecb1224a1aefe31ab9199223ba021a698c9a61469cda"
 
 [versions]
 minecraft = "1.21.1"

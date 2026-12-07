@@ -1,4 +1,4 @@
-filename = "corpse-neoforge-1.1.22+26.3.jar"
+filename = "corpse-neoforge-1.1.22+26.3.jar.disabled"
 name = "Corpse"
 side = "both"
 
@@ -11,3 +11,5 @@ url = "https://cdn.modrinth.com/data/WrpuIfhw/versions/OkV9zOJe/corpse-neoforge-
 [update.modrinth]
 mod-id = "WrpuIfhw"
 version = "OkV9zOJe"
+
+# отключён в оригинальной сборке: чтобы включить — уберите .disabled

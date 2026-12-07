@@ -282,12 +282,22 @@ metafile = true
 
 [[files]]
 file = "mods/corpse.pw.toml"
-hash = "a657283998480f04019f16c122c988a31a26baeef983a6083dafb78059ac608c863acd87abfbea4c2cbfc3d640a44360f90760e171786dc255fbe905fdb18c1c"
+hash = "a16a0d31e6dde4eea61644b780838b850fd2592380027ebe5772c6f4d62ff7e01a7abb3926e2afaa342b96b71dbde5d1cfcf960363d499623048e4fad2aa3ec7"
+metafile = true
+
+[[files]]
+file = "mods/corpse-neoforge-1-21-1-1-1-22.pw.toml"
+hash = "98023497e4eaa328880ba333ea26c48b271f2c1adc409f6c94a6084bed2f822b6540412ceca50f3fe5bef6c082964c2d49bfe035ecb4d13a5765eb75e899cbe5"
+metafile = true
+
+[[files]]
+file = "mods/corpsecurioscompat-1-21-1-neoforge-4-2-1.pw.toml"
+hash = "df7d59ec1aa058d3dd75d99dc0cafa689591397c28f1f1b12828cd8f271d67431eb1b218d476311986db8ba9da4b71bcd0404972b4232eb02225a20ce37b9db1"
 metafile = true
 
 [[files]]
 file = "mods/corpse-x-curios-api-compat.pw.toml"
-hash = "e054b72d9fe443930e894184bf8b92407eb5ae6ef6dda93906091d3db2dfb56b7085c9379e17dcac36ae40358e0d02874f49fedfd2881cd97d8f7c7a7d1b36ce"
+hash = "540e1982ea5bb95ad5349c12eb5191c6a1e48031b35bfab95ee80cd506513cdbfba942cb3668985c0b920987f8c4c862463181159cc8e5a3682f73a8c033c67b"
 metafile = true
 
 [[files]]
@@ -1202,12 +1212,12 @@ metafile = true
 
 [[files]]
 file = "bivrik/common.json"
-hash = "bc8e02c8773035c30fa1ca9e6cf3f60613e1396e9bc69282f64288d2af7be64979048c4dcbb36e87af2d0ee8998e588bbc2bb69368b84e5d81fa29eb48e2d476"
+hash = "08635e9f8bf9026e95ee1d3d3d5c5a6378ed1a2ded5f795187cc7340c8d7561c5eaadb3d2936f60657616cccf82cb9c012de32a1e2ad4b7541e7c14719223dcc"
 preserve = true
 
 [[files]]
 file = "bivrik/mods/fancytoasts.json"
-hash = "692881edcc1691ceb2a35fd27f8db524474759a0245ed63d6ce9e99a336e91ca5549d81485d5a2ee473b0797dbce86a675e063735dda75906b96f145f01b83de"
+hash = "6a5b7a0acd9d73900c57013ba0f17a5eaf66097315bd29b806a5dbf3b583de5e32fb14b3f1c5866f8333d152350ac39161b98ecb102559762ee989adda4cddfc"
 preserve = true
 
 [[files]]
@@ -4062,7 +4072,7 @@ preserve = true
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "377aa341588b28ddaea8c1ea2e1badfba31c7a612a9dcdb0c9e0642939ca11d35efde414b5454d093734d293b014dd34d706d7c186bfc270a9482787fbb3e5d1"
+hash = "39fd9ea51237f835e4a0c6a9c5206541e14b0dfc59791e78924bbdf8ea839f99c39ea9737c4e33f97e6a22bd4a768d9b95e090737163f79bad41a52ea7e7acb5"
 preserve = true
 
 [[files]]
@@ -4137,7 +4147,7 @@ preserve = true
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "1fb7cac259874e15c72fbb45a6a98285498434fee670954c0b4beb0a5401480c8db9b06cf7876e6ccda174dc471af8701b80ee52dd3415a29543754322b1e512"
+hash = "85a513a26178b29f8db23eed40c6424f116ee506527efde6b5c66701fe7da8e85858dbe9d27c71e709f15edd03a3c02762a2c2a053d9da2fe90fda1b5331ff4c"
 preserve = true
 
 [[files]]
@@ -4252,7 +4262,7 @@ preserve = true
 
 [[files]]
 file = "config/jade/plugins.json"
-hash = "0c2181a0f4e12d8d866c5ce1a1c32ec2188942f50f88270a9d8caca892a355d50e9c60d1587e08cb593b88cc8e2b96cf6c03c7f8a9f2abb0e2a7f06a8d4788d4"
+hash = "9f2455ed43e76fec44cdceb119317f063281df1fd1c02013f4c817e33dac2250f75f89fe04eef5b8e81d6331066c5ea15c2034ad2b7f9c588954225ac8cba076"
 preserve = true
 
 [[files]]

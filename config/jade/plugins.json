@@ -70,9 +70,6 @@
     "goggles.detailed": false,
     "placard": true
   },
-  "butchery": {
-    "player_corpse_status": true
-  },
   "jade_access": {
     "held_item": true,
     "sign": true,
@@ -93,9 +90,6 @@
     "registry_name": "OFF",
     "block_properties": false,
     "mod_name": true
-  },
-  "create_aeronautics_throwable_rope_connector": {
-    "mounted_launcher": true
   },
   "balm": {
     "jade": true
@@ -123,6 +117,9 @@
   },
   "supplementaries": {
     "hat_stand": true
+  },
+  "corpse": {
+    "corpse": true
   },
   "storagedrawers": {
     "display.stacklimit": true,

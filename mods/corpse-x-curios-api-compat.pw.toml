@@ -1,4 +1,4 @@
-filename = "corpsecurioscompat-26.3-NeoForge-4.2.1.jar"
+filename = "corpsecurioscompat-26.3-NeoForge-4.2.1.jar.disabled"
 name = "Corpse x Curios API Compat"
 side = "both"
 
@@ -11,3 +11,5 @@ url = "https://cdn.modrinth.com/data/pJGcKPh1/versions/l532IHiu/corpsecurioscomp
 [update.modrinth]
 mod-id = "pJGcKPh1"
 version = "l532IHiu"
+
+# отключён в оригинальной сборке: чтобы включить — уберите .disabled
