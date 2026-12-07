@@ -637,7 +637,7 @@ metafile = true
 
 [[files]]
 file = "mods/iris-neoforge-1-8-14-beta-1-mc1-21-1.pw.toml"
-hash = "f8f04e696addb227443e2cfc1f7111cb85f5389519d5006fbcb0d054d6678fe09b5c7d2307bf0e9b45558d7ff72beca8c3331e295d0b4c42511e4a0a833ba37c"
+hash = "df7ae817f530a31725334fd617ee048111a09ab3396d079a65fc80a1e4b60072427e9952eaef1481b8b7f53efacb26418e517aaf4779aa1ccb1b1ed6963fb67d"
 metafile = true
 
 [[files]]
