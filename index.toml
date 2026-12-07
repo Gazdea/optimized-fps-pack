@@ -281,6 +281,16 @@ hash = "f6b6ec0257b2caf3768a81ac724a34495f89d2bd79e3208c6f851b629da9dc19b0851f16
 metafile = true
 
 [[files]]
+file = "mods/corpse.pw.toml"
+hash = "a657283998480f04019f16c122c988a31a26baeef983a6083dafb78059ac608c863acd87abfbea4c2cbfc3d640a44360f90760e171786dc255fbe905fdb18c1c"
+metafile = true
+
+[[files]]
+file = "mods/corpse-x-curios-api-compat.pw.toml"
+hash = "e054b72d9fe443930e894184bf8b92407eb5ae6ef6dda93906091d3db2dfb56b7085c9379e17dcac36ae40358e0d02874f49fedfd2881cd97d8f7c7a7d1b36ce"
+metafile = true
+
+[[files]]
 file = "mods/crash-assistant.pw.toml"
 hash = "abbccbd6b3fb0d0cf00d2e59a0fd637fa7738d5198ba3f75e324d315ed63c5cccca68eab2e484ce280a0fd7a8341d407161364fc1316aab69d10fac3c26d210f"
 metafile = true
