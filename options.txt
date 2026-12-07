@@ -48,7 +48,7 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["mod/punchy:resourcepacks/punchy","vanilla","generated/fragmentum_layer","mod_resources","moonlight:merged_pack","builtin/agricraft_resourcepacks_farmersdelight","file/Fluid-Foolish-1.0.1.zip"]
+resourcePacks:["mod/punchy:resourcepacks/punchy", "vanilla", "generated/fragmentum_layer", "mod_resources", "moonlight:merged_pack", "builtin/agricraft_resourcepacks_farmersdelight", "file/Fluid-Foolish-1.0.1.zip", "file/RU-Mods-1.21.1"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:ru_ru
