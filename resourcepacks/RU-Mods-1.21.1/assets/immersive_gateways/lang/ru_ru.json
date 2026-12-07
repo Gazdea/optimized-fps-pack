@@ -1,0 +1,15 @@
+{
+  "block.immersive_gateways.gateway": "Шлюз",
+  "immersive_gateways.automatic_generation_disabled": "Автоматическая генерация порталов отключена.",
+  "immersive_gateways.command.automatic_generation": "Автоматическая генерация порталов: %s.",
+  "immersive_gateways.command.detect": "Шлюз в %s указывает на %s.",
+  "immersive_gateways.command.detect_missing": "Для %s нет сохранённого соединения шлюза.",
+  "immersive_gateways.command.dimension_mismatch": "Начало шлюза находится в другом измерении. Сначала выполните /gateway start здесь.",
+  "immersive_gateways.command.finish": "Соединение шлюза добавлено.",
+  "immersive_gateways.command.look_at_gateway": "Сначала посмотрите на блок шлюза.",
+  "immersive_gateways.command.start": "Начало шлюза установлено на %s.",
+  "immersive_gateways.command.start_required": "Сначала выполните /gateway start.",
+  "immersive_gateways.not_loaded_yet": "Загрузка...",
+  "immersive_gateways.outside_world_border": "Пункт назначения находится за пределами границы мира.",
+  "item.immersive_gateways.gateway": "Шлюз"
+}

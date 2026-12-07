@@ -1,0 +1,14 @@
+{
+  "options.availableKeys": "Доступные клавиши",
+  "options.confirmReset": "Подтвердить?",
+  "options.showAll": "Показать все",
+  "options.showConflicts": "Показать конфликтующие",
+  "options.showNone": "Показать не привязанные",
+  "options.sort": "Сортировать",
+  "options.sortAZ": "А->Я",
+  "options.sortKeyAZ": "Клавиши А->Я",
+  "options.sortKeyZA": "Клавиши Я->А",
+  "options.sortNone": "Ничего",
+  "options.sortZA": "Я->А",
+  "options.toggleFree": "Переключить свободные"
+}

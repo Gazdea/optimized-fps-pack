@@ -1,0 +1,22 @@
+{
+  "block.ccgamepads.gamepad_peripheral": "Периферия геймпада",
+  "config.ccgamepads.controller": "Контроллер",
+  "config.ccgamepads.controller.auto": "Авто",
+  "config.ccgamepads.controller.button": "Контроллер: %s",
+  "config.ccgamepads.controller.default": "по умолчанию",
+  "config.ccgamepads.controller.set_default": "Установить по умолчанию",
+  "config.ccgamepads.controller.title": "Выбрать контроллер",
+  "config.ccgamepads.controller.unavailable": "не подключён",
+  "config.ccgamepads.render3d_gamepad": "Геймпад 3D-рендерера",
+  "config.ccgamepads.title": "CC: геймпады",
+  "config.ccgamepads.wire_cables": "Проводные кабели",
+  "item.ccgamepads.gamepad": "Геймпад",
+  "item.ccgamepads.gamepad_peripheral": "Периферия геймпада",
+  "itemGroup.ccgamepads": "CC: геймпады",
+  "message.ccgamepads.bound": "Геймпад привязан",
+  "message.ccgamepads.unbound": "Геймпад отвязан",
+  "tooltip.ccgamepads.gamepad.slot": "Слот: %s",
+  "tooltip.ccgamepads.gamepad.slot.unassigned": "Слот: не назначен",
+  "tooltip.ccgamepads.gamepad.status.bound": "Привязано к периферии геймпада",
+  "tooltip.ccgamepads.gamepad.status.unbound": "Не привязано к периферии геймпада"
+}

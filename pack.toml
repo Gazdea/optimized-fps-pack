@@ -1,0 +1,13 @@
+name = "Optimized fps 1.21.1"
+author = "Gazdeas"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "ac6942131de64901ffc2f5e11c30e50e2c4def0dcfcf1bc498ff05e25f644ad0"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

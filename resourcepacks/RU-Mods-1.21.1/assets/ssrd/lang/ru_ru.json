@@ -1,0 +1,12 @@
+{
+  "ssrd.config.max_physics_render_distance": "Максимальная дистанция Sub-Levels",
+  "ssrd.config.min_physics_render_distance": "Минимальная дистанция Sub-Levels",
+  "ssrd.config.physics_render_distance": "Дистанция Sub-Levels",
+  "ssrd.options.physics_render_distance.name": "Дистанция отрисовки физики",
+  "ssrd.options.physics_render_distance.tooltip": "Устанавливает максимальное расстояние (в чанках), на котором будут отрисовываться Sub-Levels. Максимальное значение этого ползунка зависит от дистанции отрисовки LOD Distant Horizons или Voxy и ограничено лимитом ssrdMaxRenderDistance сервера.",
+  "ssrd.screen.config.title": "Настройки отрисовки SSRD",
+  "ssrd.warning.both": "%1$s и %2$s",
+  "ssrd.warning.dh_hooks_off": "SSRD: Distant Horizons %1$s несовместим с SSRD %2$s (Ошибка: %3$s отключён). Возможны проблемы с отрисовкой, и далёкие Sub-Levels могут затухать или отображаться сквозь LOD. Проверьте обновления для SSRD и Distant Horizons.",
+  "ssrd.warning.hook.fade": "Исправление затухания",
+  "ssrd.warning.hook.projection": "Исправление глубины LOD"
+}

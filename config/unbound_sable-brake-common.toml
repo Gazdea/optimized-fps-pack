@@ -1,0 +1,37 @@
+[inertialBrake]
+	#Shaft speed at which the brake is at full strength and demands its full stress load. Below this the bite (and the load) scale linearly with speed.
+	# Default: 256.0
+	# Range: 1.0 ~ 100000.0
+	nominalRpm = 256.0
+	#Stress units the brake loads the kinetic network with at nominalRpm. At other speeds the load scales with the speed (Create rule: impact * |rpm|).
+	# Default: 20000.0
+	# Range: 0.0 ~ 1.0E9
+	stressAtNominalRpm = 20000.0
+	#Linear damping rate [1/s] at nominalRpm and referenceMass. The craft's velocity decays as exp(-rate * t); bigger values stop it faster.
+	# Default: 0.8
+	# Range: 0.0 ~ 100.0
+	linearBrakeStrength = 0.8
+	#Same, but for the craft's spin (angular velocity). Keep it lower than the linear value if you do not want the brake to also stop rotation quickly.
+	# Default: 0.5
+	# Range: 0.0 ~ 100.0
+	angularBrakeStrength = 0.5
+	#The sub-level mass at which the brake bites at exactly the strengths above. Heavier craft are braked more slowly, lighter ones faster (clamped below).
+	# Default: 1000.0
+	# Range: 0.001 ~ 1.0E9
+	referenceMass = 1000.0
+	#Lower clamp on referenceMass / mass, so a very heavy craft does not become effectively unbrakable.
+	# Default: 0.2
+	# Range: 0.001 ~ 1000.0
+	minimumMassFactor = 0.2
+	#Upper clamp on referenceMass / mass, so a very light craft does not stop instantly.
+	# Default: 5.0
+	# Range: 0.001 ~ 1000.0
+	maximumMassFactor = 5.0
+	#Hard cap on the fraction of velocity removed in a single physics sub-step, for stability. 0.25 means at most a quarter of the velocity per sub-step.
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	maximumDampingPerStep = 0.25
+	#Below this shaft speed the brake does nothing (avoids jitter at a standstill).
+	# Default: 1.0
+	# Range: 0.0 ~ 100000.0
+	minimumActiveRpm = 1.0

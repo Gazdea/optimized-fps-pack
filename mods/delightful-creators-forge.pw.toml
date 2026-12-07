@@ -1,0 +1,13 @@
+filename = "delightfulcreators-1.2.3.jar"
+name = "Delightful Creators [Forge] (Create and Farmer's Delight Addon)"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "ae799757477ff5a1ac9a015dacc7e8b052e525c626572e8dd0260b4b65e3b149678ee35df19031b9fc64c78709c73da3cf1ecd3d64b5577e5498c44cd9fc5d1b"
+mode = "url"
+url = "https://edge.forgecdn.net/files/9316/181/delightfulcreators-1.2.3.jar"
+
+[update.curseforge]
+file-id = 9316181
+project-id = 1275340

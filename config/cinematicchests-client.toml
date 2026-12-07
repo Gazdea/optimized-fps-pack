@@ -1,0 +1,17 @@
+#Which storage blocks open as a cinematic scene. Off: the block keeps its normal window.
+[scenes]
+	#Chests and trapped chests, single and double
+	chests = true
+	enderChests = true
+	#Barrels facing up or sideways (facing down always uses the window)
+	barrels = true
+	#Shulker boxes facing up (other directions always use the window)
+	shulkerBoxes = true
+	#Storage blocks from other mods (which ones is set in cinematicchests-startup.toml)
+	moddedContainers = true
+
+[display]
+	#Show stack sizes next to the items
+	showCounts = true
+	#Faintly mark every slot, so empty ones can be found
+	showGrid = true

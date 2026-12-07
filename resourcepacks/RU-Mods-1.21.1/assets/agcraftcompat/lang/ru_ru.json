@@ -1,0 +1,12 @@
+{
+  "agcraftcompat.configuration.items": "Список предметов",
+  "agcraftcompat.configuration.logDirtBlock": "Блок бревен из грязи",
+  "agcraftcompat.configuration.magicNumber": "Магическое число",
+  "agcraftcompat.configuration.magicNumberIntroduction": "Текст магического числа",
+  "agcraftcompat.configuration.section.agcraftcompat.common.toml": "AgriCraftCreateCompat конфиги",
+  "agcraftcompat.configuration.section.agcraftcompat.common.toml.title": "AgriCraftCreateCompat конфиги",
+  "agcraftcompat.configuration.title": "AgriCraftCreateCompat конфиги",
+  "block.agcraftcompat.example_block": "Блок Example",
+  "item.agcraftcompat.example_item": "Предмет Example",
+  "itemGroup.agcraftcompat": "Вкладка мода Example"
+}

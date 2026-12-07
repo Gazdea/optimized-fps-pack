@@ -1,0 +1,10 @@
+{
+  "message.cide.denied": "CIDE отклонил запрос: %s",
+  "message.cide.saved": "Сохранено: %s",
+  "screen.cide.new_file": "Новый файл",
+  "screen.cide.no_file": "Выберите файл",
+  "screen.cide.read_only": "Режим только для чтения сервера",
+  "screen.cide.refresh": "Обновить",
+  "screen.cide.save": "Сохранить",
+  "screen.cide.title": "CIDE"
+}

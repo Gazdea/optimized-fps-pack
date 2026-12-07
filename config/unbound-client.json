@@ -1,0 +1,23 @@
+{
+  "graphics": "high",
+  "graphics_knobs": {
+    "particles": "full",
+    "cues": "full",
+    "post": "full",
+    "glow": "full",
+    "detail": "high",
+    "distance": "full",
+    "sky": "full",
+    "console_model": "moving",
+    "console_motion": "on",
+    "console_blur": "off",
+    "shake": "full",
+    "cinema": "on"
+  },
+  "graphics_chosen": true,
+  "craft_sounds": true,
+  "ambience_sounds": true,
+  "shader_effects_risk": false,
+  "window_size": "game",
+  "search_autofocus": false
+}

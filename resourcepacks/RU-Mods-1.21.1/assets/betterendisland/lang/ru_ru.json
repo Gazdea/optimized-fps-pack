@@ -1,0 +1,15 @@
+{
+  "text.autoconfig.betterendisland-fabric-1_21.option.general.playBellSound": "Воспроизводить звук колокола",
+  "text.autoconfig.betterendisland-fabric-1_21.option.general.playBellSound.@Tooltip": "Следует ли воспроизводить звук колокола перед первым призывом Эндер-дракона и при повторных призывах",
+  "text.autoconfig.betterendisland-fabric-1_21.option.general.resummonedDragonDropsEgg": "Выпадение перевызывающего яйца дракона",
+  "text.autoconfig.betterendisland-fabric-1_21.option.general.resummonedDragonDropsEgg.@Tooltip": "Выпадает ли яйцо Эндер-Дракона всякий раз при его поражении.",
+  "text.autoconfig.betterendisland-fabric-1_21.option.general.spawnCentralTowerInitially": "Спавн центральной башни при первичной генерации",
+  "text.autoconfig.betterendisland-fabric-1_21.option.general.spawnCentralTowerInitially.@Tooltip": "Следует ли спавнить центральную башню в Краю при первой генерации мира",
+  "text.autoconfig.betterendisland-fabric-1_21.option.general.spawnCentralTowerOnResummon": "Респавн центральной башни при повторном призыве",
+  "text.autoconfig.betterendisland-fabric-1_21.option.general.spawnCentralTowerOnResummon.@Tooltip": "Следует ли респавнить центральную башню в Краю при повторном призыве Эндер-дракона",
+  "text.autoconfig.betterendisland-fabric-1_21.option.general.useVanillaEndGateways": "Спавн ванильных Врат Края",
+  "text.autoconfig.betterendisland-fabric-1_21.option.general.useVanillaEndGateways.@Tooltip": "Следует ли спавнить ванильные Врата Края в Краю вместо обновлённых врат",
+  "text.autoconfig.betterendisland-fabric-1_21.option.general.useVanillaSpawnPlatform": "Появление ванильной обсидиановой площадки",
+  "text.autoconfig.betterendisland-fabric-1_21.option.general.useVanillaSpawnPlatform.@Tooltip": "Должна ли появляться ванильная обсидиановая площадка в Энде вместо  перелицованной площадки.",
+  "text.autoconfig.betterendisland-fabric-1_21.title": "YUNG's Better End Island"
+}

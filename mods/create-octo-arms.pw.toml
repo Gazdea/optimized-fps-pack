@@ -1,0 +1,13 @@
+filename = "octo-arms-2.0.0-beta.159-mc1.21.1.jar"
+name = "Create: Octo Arms"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "286a07e1c77786538931569bc8a48fac00f0bd63a5ec4ae9fc70f0eb2c8427bec73da0c38a95e5c518c4d25ac8479ded756b95c15cceee5fe9a99a2e2a704e30"
+mode = "url"
+url = "https://edge.forgecdn.net/files/9749/722/octo-arms-2.0.0-beta.159-mc1.21.1.jar"
+
+[update.curseforge]
+file-id = 9749722
+project-id = 1741356

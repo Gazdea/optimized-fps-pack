@@ -1,0 +1,7 @@
+{
+  "block.relativeblocks.block_cluster": "Кластер блоков",
+  "key.categories.relativeblocks": "Олафа относительные блоки",
+  "key.relativeblocks.toggle_stacking": "Переключить относительное складирование",
+  "message.relativeblocks.stacking_disabled": "Относительное складирование: ВЫКЛ",
+  "message.relativeblocks.stacking_enabled": "Относительное складирование: ВКЛ"
+}

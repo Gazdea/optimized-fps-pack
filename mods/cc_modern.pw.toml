@@ -1,0 +1,13 @@
+filename = "cc_modern-0.2.1.jar"
+name = "CC: Modern"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "f787022baef3179084c9ed50512637d2f4d85d3ebd7980e27b4058dce1ac99f78cc012b7204290e357da37e50844930d64c9dfd52b47b9054b9fe3c53fe9e516"
+mode = "url"
+url = "https://cdn.modrinth.com/data/Ftp3q6oJ/versions/kLXgvBxN/cc_modern-0.2.1.jar"
+
+[update.modrinth]
+mod-id = "Ftp3q6oJ"
+version = "kLXgvBxN"

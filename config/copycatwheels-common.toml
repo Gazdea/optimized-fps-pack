@@ -1,0 +1,11 @@
+[wheel]
+	#Rolling resistance coefficient
+	# Default: 0.1
+	# Range: 0.0 ~ 100.0
+	roll = 0.1
+
+[client]
+	#Hide other action messages shown above the hotbar
+	hideActionMessages = true
+	#Default state of copycat material hint. Runtime toggle with key bind.
+	showCamoHint = false

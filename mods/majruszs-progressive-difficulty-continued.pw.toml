@@ -1,0 +1,13 @@
+filename = "majruszs-difficulty-neoforge-1.21.1-1.1.8.jar"
+name = "Majrusz's Progressive Difficulty Continued"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "124b9363b993dc3735df83a0bced6d5fb733b109887cef0f24ecf5067786b3422c09995cf32cb908e959c10b44914d735e99b83f80e9339f1d918d7782c4d079"
+mode = "url"
+url = "https://edge.forgecdn.net/files/9815/370/majruszs-difficulty-neoforge-1.21.1-1.1.8.jar"
+
+[update.curseforge]
+file-id = 9815370
+project-id = 1670460

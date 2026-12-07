@@ -1,0 +1,13 @@
+filename = "unbound-neoforge-1.21.1-0.17.0.jar"
+name = "Unbound"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "bc608a32a50e9d4868b6cbf278ef39cc04e0311cc80034ae51bc1d8572f5745876108bea1aa725109f205935be4b781f8aa24f757843a74f02ea780fcfa7c993"
+mode = "url"
+url = "https://edge.forgecdn.net/files/9842/703/unbound-neoforge-1.21.1-0.17.0.jar"
+
+[update.curseforge]
+file-id = 9842703
+project-id = 1750057

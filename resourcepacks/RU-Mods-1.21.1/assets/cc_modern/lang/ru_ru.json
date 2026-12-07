@@ -1,0 +1,19 @@
+{
+  "block.cc_modern.angled_monitor": "Наклонный монитор",
+  "block.cc_modern.angled_monitor_advanced": "Улучшенный наклонный монитор",
+  "block.cc_modern.server": "Сервер",
+  "block.cc_modern.server_advanced": "Улучшенный сервер",
+  "block.cc_modern.server_advanced_ender": "Улучшенный эндер-сервер",
+  "block.cc_modern.server_ender": "Эндер-сервер",
+  "block.cc_modern.transparent_monitor": "Прозрачный монитор",
+  "block.cc_modern.transparent_monitor_advanced": "Улучшенный прозрачный монитор",
+  "block.cc_modern.transparent_wall_monitor": "Прозрачный стенный монитор",
+  "block.cc_modern.transparent_wall_monitor_advanced": "Улучшенный прозрачный стенный монитор",
+  "block.cc_modern.wall_monitor": "Стенный монитор",
+  "block.cc_modern.wall_monitor_advanced": "Улучшенный стенный монитор",
+  "block.cc_modern.wall_terminal": "Стенный терминал",
+  "block.cc_modern.wall_terminal_advanced": "Улучшенный стенный терминал",
+  "cc_modern.configuration.preventMergeWhenSneaking": "Предотвратить слияние при приседании",
+  "cc_modern.configuration.preventMergeWhenSneaking.tooltip": "Когда включено, приседание при установке монитора предотвращает его слияние с соседними мониторами.",
+  "creativetab.cc_modern.tab": "CC: Modern"
+}

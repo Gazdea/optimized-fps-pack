@@ -1,0 +1,13 @@
+filename = "Explorify-v1.6.6.mod.jar"
+name = "Explorify – Dungeons & Structures"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "d4368c83b493c6fcf9b489cd91b4d1e468d695d099d9df3845a6fcee07ef58dc35074557d0108627b98c9941b1e6a6c0bcdbbcd121e8915514a21b91e9d38530"
+mode = "url"
+url = "https://edge.forgecdn.net/files/9509/145/Explorify-v1.6.6.mod.jar"
+
+[update.curseforge]
+file-id = 9509145
+project-id = 698309

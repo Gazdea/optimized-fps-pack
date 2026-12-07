@@ -1,0 +1,10 @@
+{
+  "block.sawmill.sawmill": "Лесопилка",
+  "container.sawmill.sawmill": "Лесопилка",
+  "entity.minecraft.villager.carpenter": "Плотник",
+  "entity.minecraft.villager.sawmill.carpenter": "Плотник",
+  "sawmill.category.wood_cutting": "Распиловка",
+  "subtitles.sawmill.entity.villager.work_carpenter": "Плотник работает",
+  "subtitles.sawmill.ui.sawmill.take_result": "Лесопилка использована",
+  "tag.recipe_type.sawmill.whitelist": "Whitelist"
+}

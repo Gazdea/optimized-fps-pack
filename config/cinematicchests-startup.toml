@@ -1,0 +1,17 @@
+#Modded storage blocks. Must match on the server and all clients. Changes apply after a restart.
+[modded]
+	#Give a scene to modded blocks that extend vanilla's chest, ender chest, barrel or shulker box
+	autoDetect = true
+	#Give a scene to the storage of mods known to work with this add-on, when they are installed:
+	#Sophisticated Storage's chests, barrels and shulker boxes (all tiers)
+	builtInSupport = true
+	#More blocks, as "modid:block=shape". * matches any characters, so "somemod:*_chest=chest" adds a whole family.
+	#A shape listed here overrides a detected one. Shapes:
+	#  chest   - chest-shaped with a lid: the items lie inside
+	#  barrel  - the items lie on its top (facing up) or sit on its front (facing sideways)
+	#  shulker - a box whose lid lifts: the items sit in the opening
+	#  front   - anything else: the items sit upright on its front face
+	#The block must open a container when right-clicked. Example: [sophisticatedstorage:*chest=chest, sophisticatedstorage:*barrel=barrel, somemod:crate=front]
+	extraContainers = []
+	#Block ids that keep their normal window, even if detected (vanilla ones too, e.g. "minecraft:barrel"); * works here too
+	excluded = []

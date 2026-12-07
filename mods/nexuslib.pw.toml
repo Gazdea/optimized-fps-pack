@@ -1,0 +1,13 @@
+filename = "nexuslib-neoforge-1.21.1-1.2.2.jar"
+name = "NexusLib"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "096256ead025868ea0306e2f6938564a71a9e2c8537ea8e852c5e8c03996ec2ed97f67a6478b1ace93c17a8a46a759ba622117a6953208b0831822d48dd069b3"
+mode = "url"
+url = "https://cdn.modrinth.com/data/bgDhVmqz/versions/y8nzE8x2/nexuslib-neoforge-1.21.1-1.2.2.jar"
+
+[update.modrinth]
+mod-id = "bgDhVmqz"
+version = "y8nzE8x2"

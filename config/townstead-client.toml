@@ -1,0 +1,93 @@
+[mood_audio]
+	#Mute villager mood vocalizations tied to laughter/celebration and crying.
+	muteMoodVocalizations = true
+
+[catalog]
+	#Use the Townstead extended catalog with kitchen building tiers. Disable to use MCA's original catalog.
+	useTownsteadCatalog = true
+
+[dialogue]
+	#Show the Townstead visual overlay on MCA's talk screen. Set to false to use MCA's default talk screen.
+	useRpgDialogue = true
+	#How fast dialogue text types out: SLOW, NORMAL, FAST, or INSTANT (each line shown whole).
+	#Allowed Values: SLOW, NORMAL, FAST, INSTANT
+	dialogueTextSpeed = "NORMAL"
+	#The dialogue theme to use, by id, or "auto" (townstead:stoneborn when the Stoneborn resource pack is on, else townstead:classic). Resource packs add themes under assets/<namespace>/dialogue_theme/, data packs under data/<namespace>/dialogue_theme/.
+	dialogueTheme = "auto"
+	#Let characters with their own dialogue theme restyle the dialogue screen while they speak.
+	characterDialogueThemes = true
+	#Show a speech mark over villagers who have something for you: a scene, a quest to hand back, or one in progress.
+	showStoryMarks = true
+	#How story marks look: AUTO (Stoneborn when that resource pack is on, else Bright), BRIGHT (a white bubble), PARCHMENT (warm paper and ink), EMBER (a dark bubble with a glowing mark) or STONEBORN (a stone plaque).
+	#Allowed Values: AUTO, BRIGHT, PARCHMENT, EMBER, STONEBORN
+	storyMarkStyle = "AUTO"
+	#Show a villager's age next to their birthday when you hover their name on the interact screen.
+	showVillagerAge = true
+
+[needs_display]
+	#Unit for villager temperature readouts. Everything is Celsius underneath; this only changes what is shown.
+	#Allowed Values: CELSIUS, FAHRENHEIT
+	temperatureUnit = "CELSIUS"
+
+[resource_hud]
+	#Screen anchor for resource meters, or PACK_DECIDED to use each resource's datapack anchor.
+	#Allowed Values: TOP_LEFT, TOP_CENTER, TOP_RIGHT, BOTTOM_LEFT, BOTTOM_CENTER, BOTTOM_RIGHT, PACK_DECIDED
+	anchor = "PACK_DECIDED"
+	#Horizontal pixel offset from the selected anchor, before HUD scale.
+	# Default: 4
+	# Range: -4096 ~ 4096
+	offsetX = 4
+	#Vertical pixel offset from the selected anchor, before HUD scale.
+	# Default: 4
+	# Range: -4096 ~ 4096
+	offsetY = 4
+	#Scale of Townstead resource meters, in addition to Minecraft's GUI scale.
+	# Default: 1.0
+	# Range: 0.5 ~ 3.0
+	scale = 1.0
+	#Direction used when more than one resource meter is visible.
+	#Allowed Values: DOWN, RIGHT
+	stack = "DOWN"
+	#CONTEXTUAL leaves after activity using the selected exit style; NOT_AT_REST stays while away from its resting value; ALWAYS and NEVER are explicit overrides.
+	#Allowed Values: CONTEXTUAL, NOT_AT_REST, ALWAYS, NEVER
+	visibility = "CONTEXTUAL"
+	#Visual transition used when a contextual resource leaves the HUD. INSTANT disables the transition without forcing the meter to stay visible.
+	#Allowed Values: INSTANT, FADE, SLIDE, FLICKER
+	exitStyle = "FADE"
+	#Ticks a contextual resource stays fully visible after its value or definition changes.
+	# Default: 60
+	# Range: 0 ~ 1200
+	holdTicks = 60
+	#Ticks used by the selected contextual exit transition after the hold time.
+	# Default: 10
+	# Range: 0 ~ 200
+	fadeTicks = 10
+	#Draw the current and maximum values beside resource meters.
+	showValues = true
+
+[attachments]
+	#Secondary motion on tails, ears, hair and other attachments: FULL, LOW (nearby bearers only, no wind) or OFF. Reduce Motion caps this at LOW.
+	#Allowed Values: OFF, LOW, FULL
+	physics = "FULL"
+	#Let a soft part you wear (a sac, a belly) nudge you gently away from walls it presses on.
+	softPush = true
+
+[accessibility]
+	#Reduce non-essential motion across Townstead UI: dialogue text effects (wave, shake, bounce, scale), the calendar stamp drawer slide, and similar. Emotion colors still apply.
+	reduceMotion = false
+	#Disable screen-space and world-space particles during dialogue.
+	disableParticles = false
+	#Prevent the camera from rotating to face the villager during dialogue.
+	disableCameraMovement = false
+	#Add distinct hatching patterns to Spirit page bars so they can be told apart without color.
+	spiritColorblindPatterns = false
+	#Announce the hovered spirit row through the narrator (e.g., 'Nautical: 10 of 25 points, Dockside').
+	spiritNarration = false
+	#Grow Spirit page row heights and bar thickness for easier clicking on touch or low-precision setups.
+	spiritLargerHitTargets = false
+	#Use stronger borders and pure black/white text on the Spirit page.
+	spiritHighContrast = false
+	#Text scale multiplier for the Spirit page (1.0 = default, 1.5 = 50% larger). Respects MC's overall GUI scale.
+	# Default: 1.0
+	# Range: 1.0 ~ 2.0
+	spiritFontScale = 1.0

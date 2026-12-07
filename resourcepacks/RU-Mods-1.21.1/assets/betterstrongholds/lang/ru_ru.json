@@ -1,0 +1,13 @@
+{
+  "Use /locate structure betterstrongholds:stronghold instead!": "Используйте /locate structure betterstrongholds:stronghold вместо этого!",
+  "betterstrongholds.commands.locate.stronghold": "Используйте /locate structure betterstrongholds:stronghold вместо этого!",
+  "text.autoconfig.betterstrongholds-fabric-1_21.option.betterStrongholds": "Улучшенные крепости YUNG'а",
+  "text.autoconfig.betterstrongholds-fabric-1_21.option.betterStrongholds.general": "Общие настройки",
+  "text.autoconfig.betterstrongholds-fabric-1_21.option.betterStrongholds.general.@Tooltip": "Общие настройки",
+  "text.autoconfig.betterstrongholds-fabric-1_21.option.betterStrongholds.general.enableStructureRuin": "Включить разрушение структур",
+  "text.autoconfig.betterstrongholds-fabric-1_21.option.betterStrongholds.general.enableStructureRuin.@Tooltip[0]": "Позволяет крепостям немного разрушаться маленькими лапшевыми пещерами.",
+  "text.autoconfig.betterstrongholds-fabric-1_21.option.betterStrongholds.general.enableStructureRuin.@Tooltip[1]": "Обратите внимание, что они не будут затронуты большими пещерами.",
+  "text.autoconfig.betterstrongholds-fabric-1_21.option.betterStrongholds.general.filledPortalFrameChance": "Шанс заполненной рамы портала",
+  "text.autoconfig.betterstrongholds-fabric-1_21.option.betterStrongholds.general.filledPortalFrameChance.@Tooltip": "Шанс того, что каждый блок Рамы портала Края сгенерируется уже заполненным Оком Края.",
+  "text.autoconfig.betterstrongholds-fabric-1_21.title": "Улучшенные крепости YUNG'а"
+}

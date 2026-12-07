@@ -1,0 +1,345 @@
+[systems]
+	#Run the careers system in this world. When false it stops acting; its saved data is kept.
+	careers = true
+	#Run the work system in this world. When false it stops acting; its saved data is kept.
+	work = true
+	#Run the farming system in this world. When false it stops acting; its saved data is kept.
+	farming = true
+	#Run the fishing system in this world. When false it stops acting; its saved data is kept.
+	fishing = true
+	#Run the shepherding system in this world. When false it stops acting; its saved data is kept.
+	shepherding = true
+	#Run the hospitality system in this world. When false it stops acting; its saved data is kept.
+	hospitality = true
+	#Run the clothing system in this world. When false it stops acting; its saved data is kept.
+	clothing = true
+	#Run the shifts system in this world. When false it stops acting; its saved data is kept.
+	shifts = true
+	#Run the hangouts system in this world. When false it stops acting; its saved data is kept.
+	hangouts = true
+	#Run the reactions system in this world. When false it stops acting; its saved data is kept.
+	reactions = true
+	#Run the roots system in this world. When false it stops acting; its saved data is kept.
+	roots = true
+	#Run the cultures system in this world. When false it stops acting; its saved data is kept.
+	cultures = true
+	#Run the naming system in this world. When false it stops acting; its saved data is kept.
+	naming = true
+	#Run the chronicles system in this world. When false it stops acting; its saved data is kept.
+	chronicles = true
+	#Run the politics system in this world. When false it stops acting; its saved data is kept.
+	politics = true
+	#Run the spirit system in this world. When false it stops acting; its saved data is kept.
+	spirit = true
+	#Run the calendar system in this world. When false it stops acting; its saved data is kept.
+	calendar = true
+	#Run the quests system in this world. When false it stops acting; its saved data is kept.
+	quests = true
+	#Run the stories system in this world. When false it stops acting; its saved data is kept.
+	stories = true
+	#Run the personas system in this world. When false it stops acting; its saved data is kept.
+	personas = true
+
+[needs]
+	#How fast hunger, thirst and tiredness build up. 1.0 is normal, 0.5 is half as fast.
+	# Default: 1.0
+	# Range: 0.25 ~ 3.0
+	pace = 1.0
+	#Villagers with no food or no water left take damage, like a starving player. Babies are spared.
+	canKill = false
+	#Teens may drink alcohol. Children and younger never do.
+	teensMayDrinkAlcohol = false
+
+	[needs.hunger]
+		#Enable villager hunger simulation. When disabled, villagers skip all hunger decay, eating behaviors, and hunger-driven mood drift.
+		enableVillagerHunger = true
+		#Allow villagers to eat from their own inventory.
+		enableSelfInventoryEating = true
+		#Allow villagers to collect food from ground items.
+		enableGroundItemSourcing = true
+		#Allow villagers to pull food from containers / item handlers.
+		enableContainerSourcing = true
+		#Allow villagers to harvest mature crops for food as an emergency fallback. Disabled by default to avoid broad crop scans.
+		enableCropSourcing = false
+		#Rank plated meals and other served food alongside chests and dropped items, with a bonus, so a nearby laid table beats a far pantry. When false, villagers eat served food only once no stored or dropped food is reachable.
+		preferServedFood = true
+		#Let villagers teleport when they eat chorus fruit, just like players do.
+		enableChorusFruitTeleport = true
+		#Let villagers drop empty containers left from eating/drinking (bowls, bottles, buckets) into nearby storage, preferring kitchen storage. Skipped while actively working so tools aren't taken mid-task.
+		enableEmptyContainerDropoff = true
+
+	[needs.temperature]
+		#Enable villager body temperature. Villagers drift toward the climate at their own position, dress for it, and seek a hearth or shade when they cannot cope. Disable to keep every villager comfortable.
+		enableVillagerTemperature = true
+		#Which mod reports the ambient temperature at a villager position.
+		#"auto" prefers Legendary Survival Overhaul, then Cold Sweat, then Tough As Nails, then Homeostatic, then the built-in climate model.
+		#Naming a mod pins it when installed; "builtin" ignores temperature mods entirely.
+		preferredBackend = "auto"
+		#Who decides the climate (seasons, biomes, day and night, weather, dimensions) when a temperature mod is installed.
+		#"townstead": Townstead's climate model drives the temperature mod's world temperature, so every mod agrees. The temperature mod keeps body temperature, clothing and blocks.
+		#"backend": the temperature mod's own climate stands; Townstead only adds what it lacks (seasons, snow, depth).
+		climateAuthority = "townstead"
+
+	[needs.fatigue]
+		#Enable villager fatigue simulation. Villagers accumulate fatigue during activity and recover through rest.
+		enableVillagerFatigue = true
+		#Show local chat alerts when villagers collapse from exhaustion or recover.
+		enableFatigueAlerts = true
+		#Fatigue accumulation multiplier when working during aligned cycle hours.
+		fatigueNocturnalMultiplier = 0.75
+		#Fatigue accumulation multiplier when working during misaligned cycle hours.
+		fatigueMisalignedMultiplier = 1.25
+
+[conversations]
+	#Allow autonomous and Pheno villager conversations, including during hangouts. Operator previews remain available.
+	enabled = true
+	#Chance per staggered ten-second idle check to invite a nearby available villager. Hangout and Pheno invitations use their own cadence.
+	# Default: 0.3
+	# Range: 0.0 ~ 1.0
+	idleStartChance = 0.3
+
+[feedback]
+	#Allow villagers to speak data-authored feedback about their work, including one-time events and repeated requests.
+	enableWorkFeedback = true
+	#Allow villagers to repeat feedback about blocked work, such as missing supplies, tools, targets, or worksites.
+	enableRepeatedWorkRequests = true
+	#Minimum ticks between repeated work-feedback messages from one villager. A profession may request a longer interval in its feedback data.
+	# Default: 3600
+	# Range: 200 ~ 24000
+	minimumRequestIntervalTicks = 3600
+
+[farming]
+	#Enable lightweight farming assist: anti-trample and idle unstuck nudges for harvest chore.
+	enableFarmAssist = true
+	#Maximum horizontal farm radius around anchor used by farmer AI.
+	# Default: 12
+	# Range: 4 ~ 32
+	farmerFarmRadius = 12
+	#Minimum ticks before reworking the same soil cell.
+	# Default: 120
+	# Range: 0 ~ 2400
+	farmerCellCooldownTicks = 120
+	#How many times a target can fail pathing before temporary blacklist.
+	# Default: 3
+	# Range: 1 ~ 20
+	farmerPathfailMaxRetries = 3
+	#Ticks to wait before reacquiring work after no valid target.
+	# Default: 60
+	# Range: 0 ~ 1200
+	farmerIdleBackoffTicks = 60
+	#Allow farmers to place water sources in cells painted Water in the plot planner.
+	enableFarmerWaterPlacement = true
+	#Maximum horizontal distance farmers may travel to find water for bucket refills.
+	# Default: 72
+	# Range: 8 ~ 192
+	farmerWaterSourceSearchRadius = 72
+	#Vertical search radius for nearby water sources when refilling buckets.
+	# Default: 8
+	# Range: 2 ~ 32
+	farmerWaterSourceVerticalRadius = 8
+	#Radius around planned farm cells where farmers may clear removable weeds.
+	# Default: 1
+	# Range: 0 ~ 4
+	farmerGroomRadius = 1
+	#Ticks between farmer grooming target scans.
+	# Default: 60
+	# Range: 20 ~ 1200
+	farmerGroomScanIntervalTicks = 60
+
+[fishing]
+	#How many blocks away from the barrel to look for water when fishing.
+	# Default: 16
+	# Range: 4 ~ 48
+	fishermanWaterSearchRadius = 16
+	#Number of items the fisherman carries before returning to deposit.
+	# Default: 16
+	# Range: 1 ~ 64
+	fishermanInventoryFullThreshold = 16
+
+[professionWork]
+	#Allow data-authored villager jobs that deliberately kill a living target.
+	allowLethalWork = true
+	#Default minimum ticks between lethal work actions by one villager.
+	# Default: 2400
+	# Range: 200 ~ 24000
+	lethalWorkCooldownTicks = 2400
+	#Allow authored jobs to process rare display-worthy outputs instead of preserving them.
+	processTrophyOutputs = false
+
+[cannibalism]
+	#Who may eat sapient flesh (the townstead:cannibal_meats item tag). Each tier includes the ones below it:
+	#OFF: nobody. PREDATORS: roots declaring eats_sapients may eat other kinds, never their own.
+	#TRAIT: predators as above, and cannibals (born with the gene, or broken by starvation) may eat anything.
+	#EVERYONE: anything goes. Starvation can only create cannibals at TRAIT or above.
+	#At every tier, diets declaring eats_sapients (a vampire's) may eat other kinds.
+	#Allowed Values: OFF, PREDATORS, TRAIT, EVERYONE
+	mode = "OFF"
+	#Offer and work sapient meat at worksites: order sheets list it and eligible jobs may process it.
+	#Separate from mode on purpose: a village can hunt without selling, or trade without eating.
+	produce = false
+
+[vampirism]
+	#Whom vampire villagers may drink from besides animals. Each tier includes the ones below it:
+	#OFF: animals only. WILLING: also their spouse, who offers. ANYONE: any villager or player who is not a vampire.
+	#Vampires never drink from vampires.
+	#Allowed Values: OFF, WILLING, ANYONE
+	feeding = "WILLING"
+	#A vampire villager's bite can pass on Sanguinare, as a Vampirism vampire's does.
+	infection = true
+	#Vampirism's vampires spawn as wild vampire villagers of the region's Roots, who count as vampires for kills and loot.
+	replaceSpawns = true
+	#With Werewolves installed, its human werewolves spawn as wild werewolf villagers of the region's Roots. They still change into the beast at night.
+	replaceWerewolfSpawns = true
+	#Vampirism's vampire hunters spawn wearing a person of the region's Roots, in hunter gear. They keep their own behavior.
+	replaceHunterSpawns = true
+
+[caregiving]
+	#Allow adults to feed hungry babies/toddlers/children.
+	enableFeedingYoung = true
+	#Allow non-parent villagers to help feed children when parents are absent.
+	enableNonParentCaregivers = true
+
+[storage]
+	#Allow chore supply restocking and output storage automation from nearby containers.
+	enableWorkSupplyAutomation = false
+	#Allow harvesting villagers to store gathered output in nearby containers.
+	enableHarvestOutputStorage = true
+	#If true, villagers will not take food from protected storage blocks/tags.
+	respectProtectedStorage = true
+	#Block IDs that villagers must not take food from.
+	protectedStorageBlocks = []
+	#Block tags (e.g. modid:tag_name) treated as protected storage.
+	protectedStorageTags = ["townstead:protected_food_storage"]
+
+[mca_buildings]
+	#Ask MCA to rescan a room after Townstead building-signature blocks change.
+	#This fixes automatic discovery for modded appliances that are not vanilla POIs.
+	enableDiscoveryBridge = true
+	#Add a pen to the village when its fence is closed, and track when it opens.
+	#Villages with MCA's Auto Scan turned off are left alone.
+	enableEnclosureRecognition = true
+
+[roots]
+	#Root ids to disable on this server (e.g. townstead_roots:moon_elf; entries without a namespace assume townstead_roots).
+	#Blocked roots are hidden from the picker and never rolled for naturally spawned villagers.
+	#Not retroactive: villagers and players that already have a blocked root keep it.
+	blockedRoots = []
+	#Species ids to disable. Blocks every root that resolves to a listed species.
+	blockedSpecies = []
+	#Ancestry ids to disable. Blocks every root whose ancestry (declared directly or through its lineage) is listed.
+	blockedAncestries = []
+	#Lineage ids to disable. Blocks every root that selects a listed lineage.
+	blockedLineages = []
+	#Let players choose their own Root in Destiny. When false, players keep the default Root unless an operator changes it.
+	allowRootChoiceInDestiny = true
+	#Let players start as a vampire, werewolf or dhampir from the Aspects page, once, before they join any faction. Operators can always set aspects.
+	allowAspectStart = true
+	#Hearts a player needs with a villager of a Discoverable Root to discover it for the whole server.
+	# Default: 50
+	# Range: 1 ~ 100
+	discoveryHearts = 50
+	#Let Roots that are hostile to each other act on it: unarmed villagers flee, guards attack.
+	#When false, villagers and players of every Root get along. Wild mobs stay hostile.
+	hostility = true
+	#Let Roots at peace spawn in the same village even if their packs make them enemies.
+	peacefulShareVillages = true
+
+[rebirth]
+	#OFF: death works as usual. OPTIONAL: the death screen offers to be reborn as a new person. FORCED: every death is a rebirth.
+	#Allowed Values: OFF, OPTIONAL, FORCED
+	mode = "OPTIONAL"
+	#How many times faster a reborn player regains career XP, after reading their old journal, until they are back at their old level.
+	# Default: 3
+	# Range: 1 ~ 10
+	relearnSpeed = 3
+
+[personas]
+	#When false, a Persona who would die is downed instead and gets up later. When true, Personas die like anyone else.
+	permadeath = false
+	#How long a downed villager stays down when nobody helps. MINUTES: about 5 minutes. DAWN: until the next dawn, at least half a day. DAY: a full day.
+	#Allowed Values: MINUTES, DAWN, DAY
+	downedRecovery = "DAWN"
+
+[naming]
+	#How much of a villager's name screens show by default.
+	#FULL: given and family name, in the order their naming tradition reads.
+	#GIVEN: the given name alone, as it was before family names existed.
+	#FAMILY: the family name alone.
+	#Surfaces Townstead owns may override this; screens from other mods use it as it stands.
+	#Allowed Values: FULL, GIVEN, FAMILY
+	nameStyle = "FULL"
+	#How much of a villager's name the nameplate above their head shows.
+	#Separate from nameStyle because a world full of full names reads as clutter to some players
+	#and as the whole point to others.
+	#Allowed Values: FULL, GIVEN, FAMILY
+	nameplateStyle = "FULL"
+	#Remember which naming tradition each villager and each map region uses.
+	#MCA re-derives it from a list of the loaded name buckets every time it is asked, so any mod
+	#or datapack that adds one re-rolls the naming of the whole world. Recording it stops that.
+	#Turning this off does not undo what has already been recorded.
+	stableNamingRegisters = true
+
+[calendar]
+	#Active calendar profile. Use "auto" to detect seasonal mods (TFC > Serene Seasons > Ecliptic Seasons > Gregorian).
+	#Or pin a specific profile by id, e.g., townstead_calendar:default, townstead_calendar:serene, townstead_calendar:tfc, townstead_calendar:ecliptic, or any data-pack-supplied profile.
+	#Profiles are defined in data packs at data/<ns>/calendar_profile/<name>.json so any pack can add a new one in its own namespace.
+	#In-game: run /townstead calendar set-profile <id> for tab-completed picking.
+	#Admin override via /townstead calendar set-profile takes precedence over this value at runtime.
+	profile = "auto"
+	#When true, the calendar also advances by the real-world days that elapsed while
+	#the game was off (added on world load). When false, it tracks Minecraft's day
+	#counter only. Compatible with day-cycle mods either way.
+	realClockCalendar = false
+	#Game-days per narrative ("dog-years") year — the single, species-neutral aging
+	#rate. Every villager ages 1 narrative year per this many game-days; longer-lived
+	#races simply author more narrative years in their life-cycle gene and so take
+	#proportionally more game-days to live. Calendar-independent.
+	#Default 8.0: a 90-narrative-year human life takes ~720 game-days (~2 years on the
+	#default 365-day calendar). Raise it to slow all aging, lower it to speed all aging.
+	# Default: 8.0
+	# Range: 0.01 ~ 100000.0
+	agingScale = 8.0
+	#When true, villagers hold their current life stage and apparent age, and the
+	#away-time age catch-up is skipped. Animals still grow normally while loaded.
+	disableVillagerAging = false
+	#When false, villagers stay adults instead of becoming seniors, and current seniors
+	#become adults again.
+	enableSeniors = true
+	#APPLIES ONLY TO NEW WORLDS. Editing this on an existing save has no effect.
+	#When true and the world is freshly created (no admin/datapack set dayTime forward),
+	#roll a random starting year and day-of-year. Disable to always start at
+	#(start year minimum) day 1. Seasonal mods will still drive their own season.
+	randomizeStart = true
+	#APPLIES ONLY TO NEW WORLDS. Lower bound (inclusive) for the rolled starting display year.
+	# Default: 1500
+	# Range: 0 ~ 100000
+	startYearMin = 1500
+	#APPLIES ONLY TO NEW WORLDS. Upper bound (inclusive) for the rolled starting display year.
+	#If <= min, only min is used.
+	# Default: 2200
+	# Range: 0 ~ 100000
+	startYearMax = 2200
+
+[performance]
+	#Villagers far from every player think and move less often. They return to full detail
+	#when a player comes near, or when they are hurt, trading or in danger.
+	farVillagerDetail = true
+
+[debug]
+	#Enable debug chat messages for villager AI (farmer, cook, etc.).
+	debugVillagerAI = false
+	#Enable sleep/rest debug logs and villager debug state updates.
+	debugVillagerSleep = false
+	#Enable verbose Townstead diagnostic logging across subsystems (animation bridge, etc.).
+	debugLogging = false
+
+[attachments]
+	#Attachments can come off when they take enough damage. When disabled, they only get wounded.
+	severing = true
+	#Show blood and wounds in this world, with Bit of a Mess installed.
+	gore = true
+
+[api]
+	#Mod namespaces whose writes through the Townstead API (need changes, XP awards, skills) are refused.
+	#Reads and events are never affected. Example: ["mcaquests"].
+	deniedWriteSources = []

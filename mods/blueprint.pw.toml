@@ -1,0 +1,13 @@
+filename = "blueprint-1.21.1-8.2.1.jar"
+name = "Blueprint"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "14a80ef6c6c44a9a577a07d687e851a8cc9486d19d926cbefaacd93b8a16754faa415077e960c804f7318196ec36d401e4ee39b279a63df50e1246392be19402"
+mode = "url"
+url = "https://cdn.modrinth.com/data/VsM5EDoI/versions/V8XJpyQM/blueprint-1.21.1-8.2.1.jar"
+
+[update.modrinth]
+mod-id = "VsM5EDoI"
+version = "V8XJpyQM"

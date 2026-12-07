@@ -1,0 +1,13 @@
+filename = "advancements_reloaded-0.6.1-neoforge-1.21.1.jar"
+name = "Advancements Reloaded"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "221a6ce220579edbe6483ca39a3b743a02571eb33d3f97b0b36aa2fa031e9c568c10c2e750f0936c79473e2e26ceb0fe0beabdf53650c12ed1d4a0f450d13c16"
+mode = "url"
+url = "https://edge.forgecdn.net/files/5835/520/advancements_reloaded-0.6.1-neoforge-1.21.1.jar"
+
+[update.curseforge]
+file-id = 5835520
+project-id = 1113876

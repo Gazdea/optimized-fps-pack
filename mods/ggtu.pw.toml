@@ -1,0 +1,13 @@
+filename = "NeoForgeGGTU-1.2.4-mc1.21.1.jar"
+name = "GGTU"
+side = "client"
+
+[download]
+hash-format = "sha512"
+hash = "1644c649574117f64ad2e4a5209351b0e5025c2dc8a060e45e96cea0460688152f30da44226c27c0e40da4d63452007c25446d32f35403645e28ff2ac1d218b6"
+mode = "url"
+url = "https://edge.forgecdn.net/files/10033/694/NeoForgeGGTU-1.2.4-mc1.21.1.jar"
+
+[update.curseforge]
+file-id = 10033694
+project-id = 1730133

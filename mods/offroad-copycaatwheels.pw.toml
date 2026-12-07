@@ -1,0 +1,13 @@
+filename = "Create_CopycatWheels-neoforge-1.21.1-0.2.2.jar"
+name = "Create: CopycatWheels"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "f206e926317732eadd2edec6f3971bc7e7b848b700d559d761d044e5367664d970d38d90422f9467e425a2685a44d9470a779f5c9c656295d3a5c4e1663faaa5"
+mode = "url"
+url = "https://cdn.modrinth.com/data/b7TbpOUM/versions/pxW4IR0f/Create_CopycatWheels-neoforge-1.21.1-0.2.2.jar"
+
+[update.modrinth]
+mod-id = "b7TbpOUM"
+version = "pxW4IR0f"

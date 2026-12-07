@@ -1,0 +1,11 @@
+[links]
+	#Whether creating a link consumes one configured item from the player's inventory.
+	#Creative-mode players never consume an item and their links do not refund one.
+	consumeItemPerLink = true
+	#Registry id of the item consumed for each new link when consumeItemPerLink is enabled.
+	#Every paid link remembers the exact item it consumed, so changing this value does not alter existing refunds.
+	linkCostItem = "create:transmitter"
+	#Maximum number of links stored by one computer. Set to 0 for unlimited links.
+	# Default: 0
+	# Range: > 0
+	maxLinksPerComputer = 0

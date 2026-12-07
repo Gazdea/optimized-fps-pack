@@ -1,0 +1,13 @@
+filename = "Rus-For-Mods-1.21-1.1.zip"
+name = "Русская локализация для модов (Mods Russian Localization)"
+side = "client"
+
+[download]
+hash-format = "sha512"
+hash = "c3995d4d4b6e225e995af040304c2aa09d7daf9da36efb99610e6a90686bfbd9fb25d43fce9895322df98d58c0b19528475bd9ad36835bfc1b79554ae2e79bc5"
+mode = "url"
+url = "https://cdn.modrinth.com/data/GsoCvyCO/versions/hQjgTGgA/Rus-For-Mods-1.21-1.1.zip"
+
+[update.modrinth]
+mod-id = "GsoCvyCO"
+version = "hQjgTGgA"

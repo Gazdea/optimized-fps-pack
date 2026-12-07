@@ -1,0 +1,9 @@
+{
+  "block.cclidar.lidar": "Датчик LiDAR",
+  "cclidar.configuration.maxLidarRange": "Максимальная дальность LiDAR",
+  "cclidar.configuration.maxVerticalResolution": "Максимальное вертикальное разрешение",
+  "cclidar.configuration.section.cclidar.common.toml": "CC: LiDAR Конфиги",
+  "cclidar.configuration.section.cclidar.common.toml.title": "CC: LiDAR Конфиги",
+  "cclidar.configuration.title": "CC: LiDAR Конфиги",
+  "item.cclidar.lidar": "Датчик LiDAR"
+}

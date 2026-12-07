@@ -1,0 +1,13 @@
+filename = "Chest-Preview-NeoForge-1.21.1-1.0.0.jar"
+name = "Chest Preview"
+side = "client"
+
+[download]
+hash-format = "sha512"
+hash = "a723d4c24818ab16b7e528dbf81179cbd4bec5f2c2b7c6cfe6987f3b380ed0238429c142f90cb2f7eca6bb0096fcd5fad85121af6b8b11b8df8a05c440645233"
+mode = "url"
+url = "https://cdn.modrinth.com/data/t07LOgYU/versions/isfHBHIO/Chest-Preview-NeoForge-1.21.1-1.0.0.jar"
+
+[update.modrinth]
+mod-id = "t07LOgYU"
+version = "isfHBHIO"

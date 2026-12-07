@@ -1,0 +1,12 @@
+{
+  "aerocopycats.configuration.items": "Список предметов",
+  "aerocopycats.configuration.logDirtBlock": "Блок бревен из грязи",
+  "aerocopycats.configuration.magicNumber": "Магическое число",
+  "aerocopycats.configuration.magicNumberIntroduction": "Текст магического числа",
+  "aerocopycats.configuration.section.aerocopycats.common.toml": "aero_copycats Configs",
+  "aerocopycats.configuration.section.aerocopycats.common.toml.title": "aero_copycats Configs",
+  "aerocopycats.configuration.title": "aero_copycats Configs",
+  "block.aerocopycats.example_block": "Блок Example",
+  "item.aerocopycats.example_item": "Предмет Example",
+  "itemGroup.aerocopycats": "Вкладка мода Example"
+}

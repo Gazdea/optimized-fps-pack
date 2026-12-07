@@ -1,0 +1,13 @@
+filename = "olafsrelativeblocks-1.0.3-neoforge+mc1.21.1.jar"
+name = "Olafs Relatively Placed Blocks (Unofficial Neoforge Port)"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "96670cf04a7c8f7099591469a5b21b6887af19cf9d60a1c46587d6a2de12d5b23f7d480e798333f23777d472d118a1ff8a61258f5a409be0dfeee226ea9af1ef"
+mode = "url"
+url = "https://edge.forgecdn.net/files/8870/706/olafsrelativeblocks-1.0.3-neoforge%2Bmc1.21.1.jar"
+
+[update.curseforge]
+file-id = 8870706
+project-id = 1691165

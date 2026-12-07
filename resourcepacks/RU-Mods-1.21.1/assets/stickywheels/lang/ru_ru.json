@@ -1,0 +1,10 @@
+{
+  "force_group.stickywheels.normal_adhesion": "Обычное сцепление",
+  "force_group.stickywheels.rolling_resistance": "Сопротивление качению",
+  "force_group.stickywheels.side_friction": "Боковое трение",
+  "force_group.stickywheels.sticky_forces": "Липкое",
+  "item.offroad.sticky_large_tire": "Большая липкая шина",
+  "item.offroad.sticky_monstrous_tire": "Огромная липкая шина",
+  "item.offroad.sticky_small_tire": "Маленькая липкая шина",
+  "item.offroad.sticky_tire": "Липкая шина"
+}

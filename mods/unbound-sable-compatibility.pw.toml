@@ -1,0 +1,13 @@
+filename = "unbound_sable-0.0.6.jar"
+name = "Create: unbound-sable compatibility"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "eb8b35fca35879b0583defa85b8bd475292cc579bd7e999205454fac098a879371879fb7b002a7323da57800f83b0ed2185b50759bcf8973fe7ca109ff584c6f"
+mode = "url"
+url = "https://edge.forgecdn.net/files/10054/302/unbound_sable-0.0.6.jar"
+
+[update.curseforge]
+file-id = 10054302
+project-id = 1826346

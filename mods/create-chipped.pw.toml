@@ -1,0 +1,13 @@
+filename = "create_chipped-1.2.0-neoforge-1.21.1.jar"
+name = "Create:  Chipped"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "899601f69bf3f7c38c115b4105703d942c7fbab78dfaa046f31204e956a508c855cbd4e02c9327001a33acd3ee8b3e02c351690edf8f2fe4b7ddb9cb0c38a726"
+mode = "url"
+url = "https://edge.forgecdn.net/files/7985/40/create_chipped-1.2.0-neoforge-1.21.1.jar"
+
+[update.curseforge]
+file-id = 7985040
+project-id = 1321045

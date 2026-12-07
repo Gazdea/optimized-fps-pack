@@ -1,0 +1,13 @@
+filename = "frequency-1.21.1-neoforge-0.2.1.jar"
+name = "Frequency Create"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "002863307a16acd685c8beb79f99531a03bcd5e1cbbf834c818b3f7e4af5adc34e34bcb9e3dc09e37127da6d278b85ec7a7b171a580f918f79efa7bfaa9c453f"
+mode = "url"
+url = "https://cdn.modrinth.com/data/RgoFrYci/versions/EliWlXoD/frequency-1.21.1-neoforge-0.2.1.jar"
+
+[update.modrinth]
+mod-id = "RgoFrYci"
+version = "EliWlXoD"

@@ -1,0 +1,8 @@
+#Maximum range allowed on all LiDAR scans
+# Default: 100
+# Range: 1 ~ 512
+maxLidarRange = 100
+#Maximum vertical resolution allowed on all LiDAR scans
+# Default: 50
+# Range: 1 ~ 512
+maxVerticalResolution = 50

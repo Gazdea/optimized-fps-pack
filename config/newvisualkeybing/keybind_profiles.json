@@ -1,0 +1,2208 @@
+{
+  "version": 1,
+  "selectedProfile": 0,
+  "profiles": [
+    {
+      "name": "Profile 1",
+      "updatedAt": "2026-12-07T16:32:00.739076100",
+      "bindings": [
+        {
+          "name": "keyinfo.copycats.fill_copycat",
+          "action": "Заполнить весь элемент материалом",
+          "category": "Copycats",
+          "categoryName": "Copycats",
+          "key": "key.keyboard.left.alt",
+          "defaultKey": "key.keyboard.left.alt",
+          "priority": 0
+        },
+        {
+          "name": "create.keyinfo.alt_modifier",
+          "action": "Alt Modifier",
+          "category": "Create",
+          "categoryName": "Create",
+          "key": "key.keyboard.left.alt",
+          "defaultKey": "key.keyboard.left.alt",
+          "priority": 0
+        },
+        {
+          "name": "create.keyinfo.ctrl_modifier",
+          "action": "Ctrl Modifier",
+          "category": "Create",
+          "categoryName": "Create",
+          "key": "key.keyboard.left.control",
+          "defaultKey": "key.keyboard.left.control",
+          "priority": 0
+        },
+        {
+          "name": "create.keyinfo.shift_modifier",
+          "action": "Shift Modifier",
+          "category": "Create",
+          "categoryName": "Create",
+          "key": "key.keyboard.left.shift",
+          "defaultKey": "key.keyboard.left.shift",
+          "priority": 0
+        },
+        {
+          "name": "create.keyinfo.toolbelt",
+          "action": "Доступ к ящикам для инструментов",
+          "category": "Create",
+          "categoryName": "Create",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.left.alt",
+          "priority": 0
+        },
+        {
+          "name": "create.keyinfo.rotate_menu",
+          "action": "Открыть меню вращения блока",
+          "category": "Create",
+          "categoryName": "Create",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "create.keyinfo.toolmenu",
+          "action": "Фокусировка на интерфейсе схематики",
+          "category": "Create",
+          "categoryName": "Create",
+          "key": "key.keyboard.left.alt",
+          "defaultKey": "key.keyboard.left.alt",
+          "priority": 0
+        },
+        {
+          "name": "simulated.keyinfo.scroll_up",
+          "action": "Прокрутка вверх",
+          "category": "Create Simulated",
+          "categoryName": "Create Simulated",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "simulated.keyinfo.scroll_down",
+          "action": "Прокрутка вниз",
+          "category": "Create Simulated",
+          "categoryName": "Create Simulated",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "simulated.keyinfo.rotate_mode",
+          "action": "Режим поворота посоха физики",
+          "category": "Create Simulated",
+          "categoryName": "Create Simulated",
+          "key": "key.keyboard.tab",
+          "defaultKey": "key.keyboard.tab",
+          "priority": 0
+        },
+        {
+          "name": "create_mobile_packages.keyinfo.open_portable_stock_ticker",
+          "action": "Открыть портативный складской тикер",
+          "category": "Create: Mobile Packages",
+          "categoryName": "Create: Mobile Packages",
+          "key": "key.keyboard.i",
+          "defaultKey": "key.keyboard.g",
+          "priority": 1
+        },
+        {
+          "name": "create_mobile_packages.keyinfo.open_player_networks_screen",
+          "action": "Открыть настройки сети",
+          "category": "Create: Mobile Packages",
+          "categoryName": "Create: Mobile Packages",
+          "key": "key.keyboard.keypad.7",
+          "defaultKey": "key.keyboard.h",
+          "priority": 0
+        },
+        {
+          "name": "powergrid.keyinfo.alternate_wire_placement",
+          "action": "Альтернативное размещение проводов",
+          "category": "Power Grid",
+          "categoryName": "Power Grid",
+          "key": "key.keyboard.left.control",
+          "defaultKey": "key.keyboard.left.control",
+          "priority": 0
+        },
+        {
+          "name": "powergrid.keyinfo.pick_component",
+          "action": "Выбрать компонент",
+          "category": "Power Grid - Circuit Editor",
+          "categoryName": "Power Grid - Circuit Editor",
+          "key": "key.keyboard.s",
+          "defaultKey": "key.keyboard.s",
+          "priority": 0
+        },
+        {
+          "name": "powergrid.keyinfo.switch_layer",
+          "action": "Переключить слой",
+          "category": "Power Grid - Circuit Editor",
+          "categoryName": "Power Grid - Circuit Editor",
+          "key": "key.keyboard.x",
+          "defaultKey": "key.keyboard.x",
+          "priority": 0
+        },
+        {
+          "name": "powergrid.keyinfo.rotate_component",
+          "action": "Повернуть компонент",
+          "category": "Power Grid - Circuit Editor",
+          "categoryName": "Power Grid - Circuit Editor",
+          "key": "key.keyboard.r",
+          "defaultKey": "key.keyboard.r",
+          "priority": 0
+        },
+        {
+          "name": "powergrid.keyinfo.place_trace",
+          "action": "Проложить дорожку",
+          "category": "Power Grid - Circuit Editor",
+          "categoryName": "Power Grid - Circuit Editor",
+          "key": "key.keyboard.t",
+          "defaultKey": "key.keyboard.t",
+          "priority": 0
+        },
+        {
+          "name": "powergrid.keyinfo.delete_area",
+          "action": "Удалить участок",
+          "category": "Power Grid - Circuit Editor",
+          "categoryName": "Power Grid - Circuit Editor",
+          "key": "key.keyboard.d",
+          "defaultKey": "key.keyboard.d",
+          "priority": 0
+        },
+        {
+          "name": "key.relics.research_relic",
+          "action": "Исследовать реликвию под курсором",
+          "category": "Relics",
+          "categoryName": "Relics",
+          "key": "key.keyboard.left.shift",
+          "defaultKey": "key.keyboard.left.shift",
+          "priority": 0
+        },
+        {
+          "name": "key.relics.active_abilities_list",
+          "action": "Меню активных способностей",
+          "category": "Relics",
+          "categoryName": "Relics",
+          "key": "key.keyboard.right.shift",
+          "defaultKey": "key.keyboard.left.alt",
+          "priority": 0
+        },
+        {
+          "name": "artifacts.key.charm_of_shrinking.toggle",
+          "action": "Toggle Charm of Shrinking",
+          "category": "artifacts.key_category",
+          "categoryName": "Артефакты",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "artifacts.key.charm_of_sinking.toggle",
+          "action": "Toggle Charm of Sinking",
+          "category": "artifacts.key_category",
+          "categoryName": "Артефакты",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "artifacts.key.scarf_of_invisibility.toggle",
+          "action": "Toggle Scarf of Invisibility",
+          "category": "artifacts.key_category",
+          "categoryName": "Артефакты",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "artifacts.key.helium_flamingo.activate",
+          "action": "Активировать гелиевого фламинго",
+          "category": "artifacts.key_category",
+          "categoryName": "Артефакты",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "artifacts.key.night_vision_goggles.toggle",
+          "action": "Вкл/выкл очки ночного видения",
+          "category": "artifacts.key_category",
+          "categoryName": "Артефакты",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "artifacts.key.universal_attractor.toggle",
+          "action": "Вкл/выкл универсальный магнит",
+          "category": "artifacts.key_category",
+          "categoryName": "Артефакты",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "betterstats.key_binding.toggle_hud_screen",
+          "action": "Переключить интерфейс статистики",
+          "category": "betterstats",
+          "categoryName": "Улучшенный Экран Статистики",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.toggleCheatMode",
+          "action": "Вкл/выкл режим жульничества",
+          "category": "jei.key.category.cheat.mode",
+          "categoryName": "JEI (режим жульничества)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.cheatOneItemToInventory",
+          "action": "Выдать один предмет в инвентарь",
+          "category": "jei.key.category.cheat.mode",
+          "categoryName": "JEI (режим жульничества)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.mouse.right",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.cheatItemStackToInventory",
+          "action": "Выдать стопку в инвентарь",
+          "category": "jei.key.category.cheat.mode",
+          "categoryName": "JEI (режим жульничества)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.cheatOneItem",
+          "action": "Сжульничать 1 предмет",
+          "category": "jei.key.category.cheat.mode",
+          "categoryName": "JEI (режим жульничества)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.cheatOneItem2",
+          "action": "Сжульничать 1 предмет",
+          "category": "jei.key.category.cheat.mode",
+          "categoryName": "JEI (режим жульничества)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.mouse.right",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.cheatItemStack",
+          "action": "Сжульничать 1 стэк",
+          "category": "jei.key.category.cheat.mode",
+          "categoryName": "JEI (режим жульничества)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.cheatItemStack2",
+          "action": "Сжульничать 1 стэк",
+          "category": "jei.key.category.cheat.mode",
+          "categoryName": "JEI (режим жульничества)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.mouse.middle",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.copy.recipe.id",
+          "action": "Скопировать ID рецепта в буфер обмена",
+          "category": "jei.key.category.dev.tools",
+          "categoryName": "JEI (инструменты разработки)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.toggleEditMode",
+          "action": "Вкл/выкл режим скрытия ингредиента",
+          "category": "jei.key.category.edit.mode",
+          "categoryName": "JEI (режим правки)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.toggleHideIngredient",
+          "action": "Скрыть ингредиент",
+          "category": "jei.key.category.edit.mode",
+          "categoryName": "JEI (режим правки)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.toggleWildcardHideIngredient",
+          "action": "Скрыть ингредиент (специальный символ)",
+          "category": "jei.key.category.edit.mode",
+          "categoryName": "JEI (режим правки)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.mouse.right",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.toggleCheatModeConfigButton",
+          "action": "Вкл/выкл режим жульничества",
+          "category": "jei.key.category.hover.config.button",
+          "categoryName": "JEI (Наведение мышью на кнопку конфигурации)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.toggleHideIngredientsWhenNotSearching",
+          "action": "Скрывать ингредиенты при пустом поиске",
+          "category": "jei.key.category.hover.config.button",
+          "categoryName": "JEI (Наведение мышью на кнопку конфигурации)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.mouse.right",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.quickMove",
+          "action": "Быстро перенести образец предмета",
+          "category": "jei.key.category.mouse.hover",
+          "categoryName": "JEI (Наведение мышью)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.bookmark",
+          "action": "Добавить/убрать закладку",
+          "category": "jei.key.category.mouse.hover",
+          "categoryName": "JEI (Наведение мышью)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.a",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.showUses",
+          "action": "Отобразить применения",
+          "category": "jei.key.category.mouse.hover",
+          "categoryName": "JEI (Наведение мышью)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.u",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.showUses2",
+          "action": "Отобразить применения",
+          "category": "jei.key.category.mouse.hover",
+          "categoryName": "JEI (Наведение мышью)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.mouse.right",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.showRecipe",
+          "action": "Отобразить рецепт",
+          "category": "jei.key.category.mouse.hover",
+          "categoryName": "JEI (Наведение мышью)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.r",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.showRecipe2",
+          "action": "Отобразить рецепт",
+          "category": "jei.key.category.mouse.hover",
+          "categoryName": "JEI (Наведение мышью)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.shareToChat",
+          "action": "Поделиться предметом в чате",
+          "category": "jei.key.category.mouse.hover",
+          "categoryName": "JEI (Наведение мышью)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.maxTransferRecipeBookmark",
+          "action": "Создать рецепт в закладке (макс. кол-во)",
+          "category": "jei.key.category.mouse.hover",
+          "categoryName": "JEI (Наведение мышью)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.transferRecipeBookmark",
+          "action": "Создать рецепт в закладке (один раз)",
+          "category": "jei.key.category.mouse.hover",
+          "categoryName": "JEI (Наведение мышью)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.focusSearch",
+          "action": "Выбрать поле поиска",
+          "category": "jei.key.category.overlays",
+          "categoryName": "JEI (наложения)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.f",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.toggleBookmarkOverlay",
+          "action": "Отобразить/скрыть ингредиенты отмеченные закладкой",
+          "category": "jei.key.category.overlays",
+          "categoryName": "JEI (наложения)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.toggleOverlay",
+          "action": "Отобразить/скрыть наложения JEI",
+          "category": "jei.key.category.overlays",
+          "categoryName": "JEI (наложения)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.o",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.previousPage",
+          "action": "Предыдущая страница",
+          "category": "jei.key.category.overlays",
+          "categoryName": "JEI (наложения)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.nextPage",
+          "action": "Следующая страница",
+          "category": "jei.key.category.overlays",
+          "categoryName": "JEI (наложения)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.closeRecipeGui",
+          "action": "Закрыть интерфейс рецепта",
+          "category": "jei.key.category.recipe.gui",
+          "categoryName": "JEI (рецепты)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.escape",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.maxTransferRecipeGui",
+          "action": "Изготовить по рецепту под курсором (максимум)",
+          "category": "jei.key.category.recipe.gui",
+          "categoryName": "JEI (рецепты)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.transferRecipeGui",
+          "action": "Изготовить по рецепту под курсором (один раз)",
+          "category": "jei.key.category.recipe.gui",
+          "categoryName": "JEI (рецепты)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.previousCategory",
+          "action": "Предыдущая категория рецепта",
+          "category": "jei.key.category.recipe.gui",
+          "categoryName": "JEI (рецепты)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.page.up",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.previousRecipePage",
+          "action": "Предыдущая страница рецепта",
+          "category": "jei.key.category.recipe.gui",
+          "categoryName": "JEI (рецепты)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.page.up",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.recipeBack",
+          "action": "Предыдущий рецепт",
+          "category": "jei.key.category.recipe.gui",
+          "categoryName": "JEI (рецепты)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.backspace",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.pauseRecipeCycling",
+          "action": "Приостановить смену ингредиентов рецепта",
+          "category": "jei.key.category.recipe.gui",
+          "categoryName": "JEI (рецепты)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.left.shift",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.nextCategory",
+          "action": "Следующая категория рецепта",
+          "category": "jei.key.category.recipe.gui",
+          "categoryName": "JEI (рецепты)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.page.down",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.nextRecipePage",
+          "action": "Следующая страница рецепта",
+          "category": "jei.key.category.recipe.gui",
+          "categoryName": "JEI (рецепты)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.page.down",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.recipeForward",
+          "action": "Следующий рецепт",
+          "category": "jei.key.category.recipe.gui",
+          "categoryName": "JEI (рецепты)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.clearSearchBar",
+          "action": "Очистить фильтр поиска",
+          "category": "jei.key.category.search",
+          "categoryName": "JEI (фильтр поиска)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.mouse.right",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.previousSearch",
+          "action": "Предыдущий поиск",
+          "category": "jei.key.category.search",
+          "categoryName": "JEI (фильтр поиска)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.up",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.nextSearch",
+          "action": "Следующий поиск",
+          "category": "jei.key.category.search",
+          "categoryName": "JEI (фильтр поиска)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.down",
+          "priority": 0
+        },
+        {
+          "name": "key.ae2.ae2wtlib_stow",
+          "action": "Stow stack in hand into ME System",
+          "category": "key.ae2.category",
+          "categoryName": "Applied Energistics 2",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.ae2.mouse_wheel_item_modifier",
+          "action": "Модификатор для предметов колёсика мыши",
+          "category": "key.ae2.category",
+          "categoryName": "Applied Energistics 2",
+          "key": "key.keyboard.left.shift",
+          "defaultKey": "key.keyboard.left.shift",
+          "priority": 0
+        },
+        {
+          "name": "key.ae2.wireless_terminal",
+          "action": "Открыть беспроводной терминал",
+          "category": "key.ae2.category",
+          "categoryName": "Applied Energistics 2",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.ae2.wireless_pattern_encoding_terminal",
+          "action": "Открыть беспроводной терминал интерфейса",
+          "category": "key.ae2.category",
+          "categoryName": "Applied Energistics 2",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.ae2.wireless_pattern_access_terminal",
+          "action": "Открыть беспроводной терминал шаблонов",
+          "category": "key.ae2.category",
+          "categoryName": "Applied Energistics 2",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.ae2.portable_fluid_cell",
+          "action": "Открыть переносную жидкостную ячейку",
+          "category": "key.ae2.category",
+          "categoryName": "Applied Energistics 2",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.ae2.portable_item_cell",
+          "action": "Открыть переносную предметную ячейку",
+          "category": "key.ae2.category",
+          "categoryName": "Applied Energistics 2",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.ae2.ae2wtlib_restock",
+          "action": "Переключить авто пополнение",
+          "category": "key.ae2.category",
+          "categoryName": "Applied Energistics 2",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.ae2.ae2wtlib_magnet",
+          "action": "Переключить магнитную карту",
+          "category": "key.ae2.category",
+          "categoryName": "Applied Energistics 2",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.ae2.part_placement_opposite",
+          "action": "Поместите части на противоположную сторону",
+          "category": "key.ae2.category",
+          "categoryName": "Applied Energistics 2",
+          "key": "key.keyboard.left.control",
+          "defaultKey": "key.keyboard.left.control",
+          "priority": 0
+        },
+        {
+          "name": "key.aeronauticswinds.config",
+          "action": "Открыть настройки",
+          "category": "key.categories.aeronauticswinds",
+          "categoryName": "Create: Atmospherics",
+          "key": "key.keyboard.keypad.3",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.aeroworks.joystick.free_camera",
+          "action": "Свободная камера при управлении джойстиком",
+          "category": "key.categories.aeroworks",
+          "categoryName": "Aeroworks",
+          "key": "key.keyboard.left.shift",
+          "defaultKey": "key.keyboard.left.shift",
+          "priority": 0
+        },
+        {
+          "name": "key.betterinventory.mark_safe_entity",
+          "action": "Mark entity safe (no weapon)",
+          "category": "key.categories.betterinventory",
+          "categoryName": "Better Inventory",
+          "key": "key.keyboard.semicolon",
+          "defaultKey": "key.keyboard.semicolon",
+          "priority": 0
+        },
+        {
+          "name": "key.betterinventory.offhand_selector",
+          "action": "Offhand Carousel (hold + scroll)",
+          "category": "key.categories.betterinventory",
+          "categoryName": "Better Inventory",
+          "key": "key.keyboard.right.control",
+          "defaultKey": "key.keyboard.left.alt",
+          "priority": 0
+        },
+        {
+          "name": "key.betterinventory.open_vanilla_inventory",
+          "action": "Open the vanilla inventory",
+          "category": "key.categories.betterinventory",
+          "categoryName": "Better Inventory",
+          "key": "key.keyboard.e",
+          "defaultKey": "key.keyboard.e",
+          "priority": 0
+        },
+        {
+          "name": "key.betterinventory.trash_item",
+          "action": "Send the item under the pointer to the trash",
+          "category": "key.categories.betterinventory",
+          "categoryName": "Better Inventory",
+          "key": "key.keyboard.delete",
+          "defaultKey": "key.keyboard.delete",
+          "priority": 0
+        },
+        {
+          "name": "key.betterinventory.sort",
+          "action": "Sort the slots under the pointer",
+          "category": "key.categories.betterinventory",
+          "categoryName": "Better Inventory",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.betterinventory.swap_hotbars",
+          "action": "Swap the two hotbars",
+          "category": "key.categories.betterinventory",
+          "categoryName": "Better Inventory",
+          "key": "key.keyboard.f1",
+          "defaultKey": "key.keyboard.x",
+          "priority": 0
+        },
+        {
+          "name": "key.betterinventory.tool_wheel",
+          "action": "Tool wheel (hold and let go, or tap and click)",
+          "category": "key.categories.betterinventory",
+          "categoryName": "Better Inventory",
+          "key": "key.mouse.5",
+          "defaultKey": "key.keyboard.r",
+          "priority": 0
+        },
+        {
+          "name": "key.bits_n_tracks.next_mode",
+          "action": "Next Tool Mode",
+          "category": "key.categories.bits_n_tracks",
+          "categoryName": "Bits \u0027n\u0027 Tracks",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.bits_n_tracks.previous_mode",
+          "action": "Previous Tool Mode",
+          "category": "key.categories.bits_n_tracks",
+          "categoryName": "Bits \u0027n\u0027 Tracks",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.bits_n_tracks.step_down",
+          "action": "Scroll Down with a Tool",
+          "category": "key.categories.bits_n_tracks",
+          "categoryName": "Bits \u0027n\u0027 Tracks",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.bits_n_tracks.step_up",
+          "action": "Scroll Up with a Tool",
+          "category": "key.categories.bits_n_tracks",
+          "categoryName": "Bits \u0027n\u0027 Tracks",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.civilizations_unbound.open",
+          "action": "key.civilizations_unbound.open",
+          "category": "key.categories.civilizations_unbound",
+          "categoryName": "key.categories.civilizations_unbound",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.c",
+          "priority": 0
+        },
+        {
+          "name": "key.clickthrough.toggle",
+          "action": "Turn ClickThrough on/off",
+          "category": "key.categories.clickthrough",
+          "categoryName": "ClickThrough",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.f9",
+          "priority": 0
+        },
+        {
+          "name": "key.loadToolbarActivator",
+          "action": "Загрузить инструменты",
+          "category": "key.categories.creative",
+          "categoryName": "Творческий режим",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.x",
+          "priority": 0
+        },
+        {
+          "name": "key.saveToolbarActivator",
+          "action": "Сохранить инструменты",
+          "category": "key.categories.creative",
+          "categoryName": "Творческий режим",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.c",
+          "priority": 0
+        },
+        {
+          "name": "key.explosionoverhaul.info_scan",
+          "action": "Инфо о сканировании",
+          "category": "key.categories.explosionoverhaul",
+          "categoryName": "Переработка взрывов",
+          "key": "key.keyboard.3",
+          "defaultKey": "key.keyboard.3",
+          "priority": 0
+        },
+        {
+          "name": "key.explosionoverhaul.decline_scan",
+          "action": "Отклонить сканирование",
+          "category": "key.categories.explosionoverhaul",
+          "categoryName": "Переработка взрывов",
+          "key": "key.keyboard.2",
+          "defaultKey": "key.keyboard.2",
+          "priority": 0
+        },
+        {
+          "name": "key.explosionoverhaul.accept_scan",
+          "action": "Принять сканирование",
+          "category": "key.categories.explosionoverhaul",
+          "categoryName": "Переработка взрывов",
+          "key": "key.keyboard.1",
+          "defaultKey": "key.keyboard.1",
+          "priority": 0
+        },
+        {
+          "name": "key.ftbchunks.add_waypoint",
+          "action": "Быстро добавить путевую точку",
+          "category": "key.categories.ftbchunks",
+          "categoryName": "FTB Chunks",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.ftbchunks.map",
+          "action": "Открыть карту",
+          "category": "key.categories.ftbchunks",
+          "categoryName": "FTB Chunks",
+          "key": "key.keyboard.m",
+          "defaultKey": "key.keyboard.m",
+          "priority": 0
+        },
+        {
+          "name": "key.ftbchunks.claim_manager",
+          "action": "Открыть управление захватом",
+          "category": "key.categories.ftbchunks",
+          "categoryName": "FTB Chunks",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.ftbchunks.toggle_minimap",
+          "action": "Переключить миникарту",
+          "category": "key.categories.ftbchunks",
+          "categoryName": "FTB Chunks",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.ftbchunks.minimap.zoomIn",
+          "action": "Увеличить масштаб миникарты",
+          "category": "key.categories.ftbchunks",
+          "categoryName": "FTB Chunks",
+          "key": "key.keyboard.equal",
+          "defaultKey": "key.keyboard.equal",
+          "priority": 0
+        },
+        {
+          "name": "key.ftbchunks.minimap.zoomOut",
+          "action": "Уменьшить масштаб миникарты",
+          "category": "key.categories.ftbchunks",
+          "categoryName": "FTB Chunks",
+          "key": "key.keyboard.minus",
+          "defaultKey": "key.keyboard.minus",
+          "priority": 0
+        },
+        {
+          "name": "key.ftbchunks.waypoint_manager",
+          "action": "Управление путевыми точками",
+          "category": "key.categories.ftbchunks",
+          "categoryName": "FTB Chunks",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.ftbteams.open_gui",
+          "action": "Открыть интерфейс команд",
+          "category": "key.categories.ftbteams",
+          "categoryName": "FTB Teams",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.attack",
+          "action": "Атаковать/Разрушить",
+          "category": "key.categories.gameplay",
+          "categoryName": "Игровой процесс",
+          "key": "key.mouse.left",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "key.pickItem",
+          "action": "Выбор блока",
+          "category": "key.categories.gameplay",
+          "categoryName": "Игровой процесс",
+          "key": "key.mouse.middle",
+          "defaultKey": "key.mouse.middle",
+          "priority": 0
+        },
+        {
+          "name": "key.use",
+          "action": "Использовать/Установить",
+          "category": "key.categories.gameplay",
+          "categoryName": "Игровой процесс",
+          "key": "key.mouse.right",
+          "defaultKey": "key.mouse.right",
+          "priority": 0
+        },
+        {
+          "name": "key.gods_unbound.aegis_night_vision",
+          "action": "key.gods_unbound.aegis_night_vision",
+          "category": "key.categories.gods_unbound",
+          "categoryName": "key.categories.gods_unbound",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.n",
+          "priority": 0
+        },
+        {
+          "name": "key.gods_unbound.aegis_vision_mode",
+          "action": "key.gods_unbound.aegis_vision_mode",
+          "category": "key.categories.gods_unbound",
+          "categoryName": "key.categories.gods_unbound",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.m",
+          "priority": 0
+        },
+        {
+          "name": "key.gods_unbound.artifact_special",
+          "action": "key.gods_unbound.artifact_special",
+          "category": "key.categories.gods_unbound",
+          "categoryName": "key.categories.gods_unbound",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.v",
+          "priority": 0
+        },
+        {
+          "name": "key.gods_unbound.cycle_ability",
+          "action": "key.gods_unbound.cycle_ability",
+          "category": "key.categories.gods_unbound",
+          "categoryName": "key.categories.gods_unbound",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.k",
+          "priority": 0
+        },
+        {
+          "name": "key.gods_unbound.open_gods_screen",
+          "action": "key.gods_unbound.open_gods_screen",
+          "category": "key.categories.gods_unbound",
+          "categoryName": "key.categories.gods_unbound",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.k",
+          "priority": 0
+        },
+        {
+          "name": "key.gods_unbound.use_ability",
+          "action": "key.gods_unbound.use_ability",
+          "category": "key.categories.gods_unbound",
+          "categoryName": "key.categories.gods_unbound",
+          "key": "key.mouse.middle",
+          "defaultKey": "key.mouse.middle",
+          "priority": 0
+        },
+        {
+          "name": "key.hackersandslashers.dash",
+          "action": "key.hackersandslashers.dash",
+          "category": "key.categories.hackersandslashers",
+          "categoryName": "Hackers \u0027n Slashers",
+          "key": "key.keyboard.x",
+          "defaultKey": "key.keyboard.x",
+          "priority": 0
+        },
+        {
+          "name": "key.hackersandslashers.roll",
+          "action": "key.hackersandslashers.roll",
+          "category": "key.categories.hackersandslashers",
+          "categoryName": "Hackers \u0027n Slashers",
+          "key": "key.keyboard.left.alt",
+          "defaultKey": "key.keyboard.left.alt",
+          "priority": 0
+        },
+        {
+          "name": "key.hackersandslashers.ultimate",
+          "action": "key.hackersandslashers.ultimate",
+          "category": "key.categories.hackersandslashers",
+          "categoryName": "Hackers \u0027n Slashers",
+          "key": "key.keyboard.r",
+          "defaultKey": "key.keyboard.r",
+          "priority": 0
+        },
+        {
+          "name": "key.hackersandslashers.parry",
+          "action": "Парирование",
+          "category": "key.categories.hackersandslashers",
+          "categoryName": "Hackers \u0027n Slashers",
+          "key": "key.mouse.right",
+          "defaultKey": "key.mouse.right",
+          "priority": 0
+        },
+        {
+          "name": "key.drop",
+          "action": "Выбросить предмет",
+          "category": "key.categories.inventory",
+          "categoryName": "Инвентарь",
+          "key": "key.keyboard.q",
+          "defaultKey": "key.keyboard.q",
+          "priority": 0
+        },
+        {
+          "name": "key.swapOffhand",
+          "action": "Заменить предмет во второй руке",
+          "category": "key.categories.inventory",
+          "categoryName": "Инвентарь",
+          "key": "key.keyboard.f",
+          "defaultKey": "key.keyboard.f",
+          "priority": 0
+        },
+        {
+          "name": "key.inventory",
+          "action": "Открыть/закрыть инвентарь",
+          "category": "key.categories.inventory",
+          "categoryName": "Инвентарь",
+          "key": "key.keyboard.e",
+          "defaultKey": "key.keyboard.e",
+          "priority": 0
+        },
+        {
+          "name": "key.hotbar.1",
+          "action": "Слот 1",
+          "category": "key.categories.inventory",
+          "categoryName": "Инвентарь",
+          "key": "key.keyboard.1",
+          "defaultKey": "key.keyboard.1",
+          "priority": 0
+        },
+        {
+          "name": "key.hotbar.2",
+          "action": "Слот 2",
+          "category": "key.categories.inventory",
+          "categoryName": "Инвентарь",
+          "key": "key.keyboard.2",
+          "defaultKey": "key.keyboard.2",
+          "priority": 0
+        },
+        {
+          "name": "key.hotbar.3",
+          "action": "Слот 3",
+          "category": "key.categories.inventory",
+          "categoryName": "Инвентарь",
+          "key": "key.keyboard.3",
+          "defaultKey": "key.keyboard.3",
+          "priority": 0
+        },
+        {
+          "name": "key.hotbar.4",
+          "action": "Слот 4",
+          "category": "key.categories.inventory",
+          "categoryName": "Инвентарь",
+          "key": "key.keyboard.4",
+          "defaultKey": "key.keyboard.4",
+          "priority": 0
+        },
+        {
+          "name": "key.hotbar.5",
+          "action": "Слот 5",
+          "category": "key.categories.inventory",
+          "categoryName": "Инвентарь",
+          "key": "key.keyboard.5",
+          "defaultKey": "key.keyboard.5",
+          "priority": 0
+        },
+        {
+          "name": "key.hotbar.6",
+          "action": "Слот 6",
+          "category": "key.categories.inventory",
+          "categoryName": "Инвентарь",
+          "key": "key.keyboard.6",
+          "defaultKey": "key.keyboard.6",
+          "priority": 0
+        },
+        {
+          "name": "key.hotbar.7",
+          "action": "Слот 7",
+          "category": "key.categories.inventory",
+          "categoryName": "Инвентарь",
+          "key": "key.keyboard.7",
+          "defaultKey": "key.keyboard.7",
+          "priority": 0
+        },
+        {
+          "name": "key.hotbar.8",
+          "action": "Слот 8",
+          "category": "key.categories.inventory",
+          "categoryName": "Инвентарь",
+          "key": "key.keyboard.8",
+          "defaultKey": "key.keyboard.8",
+          "priority": 0
+        },
+        {
+          "name": "key.hotbar.9",
+          "action": "Слот 9",
+          "category": "key.categories.inventory",
+          "categoryName": "Инвентарь",
+          "key": "key.keyboard.9",
+          "defaultKey": "key.keyboard.9",
+          "priority": 0
+        },
+        {
+          "name": "key.inventoryessentials.screen_bulk_drop",
+          "action": "Bulk Drop out of Screen",
+          "category": "key.categories.inventoryessentials",
+          "categoryName": "Inventory Essentials",
+          "key": "key.mouse.left",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "key.inventoryessentials.dump_to_container",
+          "action": "Dump to Container",
+          "category": "key.categories.inventoryessentials",
+          "categoryName": "Inventory Essentials",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.inventoryessentials.restock_container",
+          "action": "Restock Container",
+          "category": "key.categories.inventoryessentials",
+          "categoryName": "Inventory Essentials",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.inventoryessentials.restock_inventory",
+          "action": "Restock Inventory",
+          "category": "key.categories.inventoryessentials",
+          "categoryName": "Inventory Essentials",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.inventoryessentials.sort_inventory",
+          "action": "Sort Inventory",
+          "category": "key.categories.inventoryessentials",
+          "categoryName": "Inventory Essentials",
+          "key": "key.mouse.middle",
+          "defaultKey": "key.mouse.middle",
+          "priority": 0
+        },
+        {
+          "name": "key.inventoryessentials.single_transfer",
+          "action": "Transfer one",
+          "category": "key.categories.inventoryessentials",
+          "categoryName": "Inventory Essentials",
+          "key": "key.mouse.left",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "key.advancements",
+          "action": "Достижения",
+          "category": "key.categories.misc",
+          "categoryName": "Разное",
+          "key": "key.keyboard.right.bracket",
+          "defaultKey": "key.keyboard.l",
+          "priority": 0
+        },
+        {
+          "name": "key.smoothCamera",
+          "action": "Кинематографическая камера",
+          "category": "key.categories.misc",
+          "categoryName": "Разное",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.fancytoasts.config_menu",
+          "action": "Меню Fancy Toasts",
+          "category": "key.categories.misc",
+          "categoryName": "Разное",
+          "key": "key.keyboard.k",
+          "defaultKey": "key.keyboard.k",
+          "priority": 0
+        },
+        {
+          "name": "key.togglePerspective",
+          "action": "Переключить перспективу",
+          "category": "key.categories.misc",
+          "categoryName": "Разное",
+          "key": "key.keyboard.f5",
+          "defaultKey": "key.keyboard.f5",
+          "priority": 0
+        },
+        {
+          "name": "key.dynamic_fps.toggle_disabled",
+          "action": "Переключить работу Dynamic FPS",
+          "category": "key.categories.misc",
+          "categoryName": "Разное",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.dynamic_fps.toggle_forced",
+          "action": "Переключить фоновый режим",
+          "category": "key.categories.misc",
+          "categoryName": "Разное",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.spectatorOutlines",
+          "action": "Подсветка игроков",
+          "category": "key.categories.misc",
+          "categoryName": "Разное",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.fullscreen",
+          "action": "Полноэкранный режим",
+          "category": "key.categories.misc",
+          "categoryName": "Разное",
+          "key": "key.keyboard.f11",
+          "defaultKey": "key.keyboard.f11",
+          "priority": 0
+        },
+        {
+          "name": "key.screenshot",
+          "action": "Сделать снимок экрана",
+          "category": "key.categories.misc",
+          "categoryName": "Разное",
+          "key": "key.keyboard.f2",
+          "defaultKey": "key.keyboard.f2",
+          "priority": 0
+        },
+        {
+          "name": "key.sprint",
+          "action": "Бег",
+          "category": "key.categories.movement",
+          "categoryName": "Движение",
+          "key": "key.keyboard.left.shift",
+          "defaultKey": "key.keyboard.left.control",
+          "priority": 0
+        },
+        {
+          "name": "key.left",
+          "action": "Влево",
+          "category": "key.categories.movement",
+          "categoryName": "Движение",
+          "key": "key.keyboard.a",
+          "defaultKey": "key.keyboard.a",
+          "priority": 0
+        },
+        {
+          "name": "key.forward",
+          "action": "Вперёд",
+          "category": "key.categories.movement",
+          "categoryName": "Движение",
+          "key": "key.keyboard.w",
+          "defaultKey": "key.keyboard.w",
+          "priority": 0
+        },
+        {
+          "name": "key.right",
+          "action": "Вправо",
+          "category": "key.categories.movement",
+          "categoryName": "Движение",
+          "key": "key.keyboard.d",
+          "defaultKey": "key.keyboard.d",
+          "priority": 0
+        },
+        {
+          "name": "key.sneak",
+          "action": "Красться",
+          "category": "key.categories.movement",
+          "categoryName": "Движение",
+          "key": "key.keyboard.left.control",
+          "defaultKey": "key.keyboard.left.shift",
+          "priority": 0
+        },
+        {
+          "name": "key.back",
+          "action": "Назад",
+          "category": "key.categories.movement",
+          "categoryName": "Движение",
+          "key": "key.keyboard.s",
+          "defaultKey": "key.keyboard.s",
+          "priority": 0
+        },
+        {
+          "name": "key.jump",
+          "action": "Прыжок",
+          "category": "key.categories.movement",
+          "categoryName": "Движение",
+          "key": "key.keyboard.space",
+          "defaultKey": "key.keyboard.space",
+          "priority": 0
+        },
+        {
+          "name": "key.command",
+          "action": "Ввод команды",
+          "category": "key.categories.multiplayer",
+          "categoryName": "Сетевая игра",
+          "key": "key.keyboard.slash",
+          "defaultKey": "key.keyboard.slash",
+          "priority": 0
+        },
+        {
+          "name": "key.chat",
+          "action": "Открыть чат",
+          "category": "key.categories.multiplayer",
+          "categoryName": "Сетевая игра",
+          "key": "key.keyboard.t",
+          "defaultKey": "key.keyboard.t",
+          "priority": 0
+        },
+        {
+          "name": "key.playerlist",
+          "action": "Список игроков",
+          "category": "key.categories.multiplayer",
+          "categoryName": "Сетевая игра",
+          "key": "key.keyboard.tab",
+          "defaultKey": "key.keyboard.tab",
+          "priority": 0
+        },
+        {
+          "name": "key.socialInteractions",
+          "action": "Экран социальных взаимодействий",
+          "category": "key.categories.multiplayer",
+          "categoryName": "Сетевая игра",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.p",
+          "priority": 0
+        },
+        {
+          "name": "key.newvisualkeybing.open_viewer",
+          "action": "Open keybind viewer",
+          "category": "key.categories.newvisualkeybing",
+          "categoryName": "New Visual Keybing",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.k",
+          "priority": 0
+        },
+        {
+          "name": "key.ponder.ponder",
+          "action": "Размышление",
+          "category": "key.categories.ponder",
+          "categoryName": "Ponder",
+          "key": "key.keyboard.w",
+          "defaultKey": "key.keyboard.w",
+          "priority": 0
+        },
+        {
+          "name": "key.punchy.inspect",
+          "action": "Inspect",
+          "category": "key.categories.punchy.tuning",
+          "categoryName": "Punchy!",
+          "key": "key.keyboard.caps.lock",
+          "defaultKey": "key.keyboard.i",
+          "priority": 0
+        },
+        {
+          "name": "key.punchy.open_main_menu",
+          "action": "Open Punchy Menu",
+          "category": "key.categories.punchy.tuning",
+          "categoryName": "Punchy!",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.f8",
+          "priority": 0
+        },
+        {
+          "name": "key.punchy.triggerable.punchy_sword_inspect_old",
+          "action": "Sword Inspect Classic",
+          "category": "key.categories.punchy.tuning",
+          "categoryName": "Punchy!",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.j",
+          "priority": 0
+        },
+        {
+          "name": "key.punchy.triggerable.punchy_sword_inspect_rework",
+          "action": "Sword inspect — reworked",
+          "category": "key.categories.punchy.tuning",
+          "categoryName": "Punchy!",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.g",
+          "priority": 0
+        },
+        {
+          "name": "key.punchy_moves.emote.hello",
+          "action": "Emote: Hello",
+          "category": "key.categories.punchy_moves",
+          "categoryName": "Punchy Moves",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.h",
+          "priority": 0
+        },
+        {
+          "name": "key.punchy_moves.emote.hello_b",
+          "action": "Emote: Hello B",
+          "category": "key.categories.punchy_moves",
+          "categoryName": "Punchy Moves",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.j",
+          "priority": 0
+        },
+        {
+          "name": "key.punchy_moves.emote.cool_emote",
+          "action": "key.punchy_moves.emote.cool_emote",
+          "category": "key.categories.punchy_moves",
+          "categoryName": "Punchy Moves",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.k",
+          "priority": 0
+        },
+        {
+          "name": "key.punchy_moves.emote.shuuba_dance",
+          "action": "key.punchy_moves.emote.shuuba_dance",
+          "category": "key.categories.punchy_moves",
+          "categoryName": "Punchy Moves",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.l",
+          "priority": 0
+        },
+        {
+          "name": "key.punchy_moves.camera_editor",
+          "action": "Open Camera Settings",
+          "category": "key.categories.punchy_moves",
+          "categoryName": "Punchy Moves",
+          "key": "key.keyboard.f7",
+          "defaultKey": "key.keyboard.f7",
+          "priority": 0
+        },
+        {
+          "name": "key.punchy_moves.emote_menu",
+          "action": "Open Emote Wheel",
+          "category": "key.categories.punchy_moves",
+          "categoryName": "Punchy Moves",
+          "key": "key.keyboard.o",
+          "defaultKey": "key.keyboard.c",
+          "priority": 0
+        },
+        {
+          "name": "key.punchy_moves.camera_toggle_v",
+          "action": "Toggle Custom Camera",
+          "category": "key.categories.punchy_moves",
+          "categoryName": "Punchy Moves",
+          "key": "key.keyboard.left.bracket",
+          "defaultKey": "key.keyboard.v",
+          "priority": 0
+        },
+        {
+          "name": "key.punchy_moves.free_camera",
+          "action": "Toggle Orbit Camera",
+          "category": "key.categories.punchy_moves",
+          "categoryName": "Punchy Moves",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.b",
+          "priority": 0
+        },
+        {
+          "name": "key.relativeblocks.toggle_stacking",
+          "action": "Toggle Relative Stacking",
+          "category": "key.categories.relativeblocks",
+          "categoryName": "Olaf\u0027s Relative Blocks",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.b",
+          "priority": 0
+        },
+        {
+          "name": "key.scguns.reload",
+          "action": "Перезарядка",
+          "category": "key.categories.scguns",
+          "categoryName": "Scorched Guns",
+          "key": "key.keyboard.r",
+          "defaultKey": "key.keyboard.r",
+          "priority": 1
+        },
+        {
+          "name": "key.scguns.unload",
+          "action": "Разрядка",
+          "category": "key.categories.scguns",
+          "categoryName": "Scorched Guns",
+          "key": "key.keyboard.u",
+          "defaultKey": "key.keyboard.u",
+          "priority": 1
+        },
+        {
+          "name": "key.scguns.melee",
+          "action": "Ближний бой",
+          "category": "key.categories.scguns",
+          "categoryName": "Scorched Guns",
+          "key": "key.keyboard.v",
+          "defaultKey": "key.keyboard.v",
+          "priority": 0
+        },
+        {
+          "name": "key.scguns.enable_exo_boots",
+          "action": "Включить ботинки экзоскелета",
+          "category": "key.categories.scguns",
+          "categoryName": "Scorched Guns",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.n",
+          "priority": 0
+        },
+        {
+          "name": "key.scguns.enable_exo_helmet",
+          "action": "Включить шлем экзоскелета",
+          "category": "key.categories.scguns",
+          "categoryName": "Scorched Guns",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.b",
+          "priority": 0
+        },
+        {
+          "name": "key.scguns.attachments",
+          "action": "Модификация обвесов",
+          "category": "key.categories.scguns",
+          "categoryName": "Scorched Guns",
+          "key": "key.keyboard.0",
+          "defaultKey": "key.keyboard.z",
+          "priority": 0
+        },
+        {
+          "name": "key.scguns.inspect",
+          "action": "Осмотреть",
+          "category": "key.categories.scguns",
+          "categoryName": "Scorched Guns",
+          "key": "key.keyboard.g",
+          "defaultKey": "key.keyboard.x",
+          "priority": 0
+        },
+        {
+          "name": "key.scguns.enable_exo_chestplate",
+          "action": "Открыть подсумки экзоскелета",
+          "category": "key.categories.scguns",
+          "categoryName": "Scorched Guns",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.m",
+          "priority": 0
+        },
+        {
+          "name": "key.scguns.swap_ammo",
+          "action": "Сменить тип боеприпаса",
+          "category": "key.categories.scguns",
+          "categoryName": "Scorched Guns",
+          "key": "key.keyboard.h",
+          "defaultKey": "key.keyboard.h",
+          "priority": 0
+        },
+        {
+          "name": "key.tentaworks.grab",
+          "action": "Grab (Actuators)",
+          "category": "key.categories.tentaworks",
+          "categoryName": "Octo Arms",
+          "key": "key.keyboard.b",
+          "defaultKey": "key.keyboard.v",
+          "priority": 1
+        },
+        {
+          "name": "key.tentaworks.furl",
+          "action": "Furl Actuators (on/off)",
+          "category": "key.categories.tentaworks",
+          "categoryName": "Octo Arms",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.tentaworks.settings",
+          "action": "Rig Settings (worn Rig)",
+          "category": "key.categories.tentaworks",
+          "categoryName": "Octo Arms",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.tentaworks.toggle",
+          "action": "Toggle Tentacle Rig (key-only mode)",
+          "category": "key.categories.tentaworks",
+          "categoryName": "Octo Arms",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.unbound_sable.helmet_scan",
+          "action": "Шлем: скан-импульс",
+          "category": "key.categories.unbound_sable",
+          "categoryName": "Unbound Sable",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.v",
+          "priority": 0
+        },
+        {
+          "name": "key.unbound_sable.helmet_poi",
+          "action": "Шлем: точки интереса",
+          "category": "key.categories.unbound_sable",
+          "categoryName": "Unbound Sable",
+          "key": "key.keyboard.j",
+          "defaultKey": "key.keyboard.j",
+          "priority": 0
+        },
+        {
+          "name": "key.villagerretaliation.open_quest_journal",
+          "action": "Open Quest Journal",
+          "category": "key.categories.villagerretaliation",
+          "categoryName": "Villager Retaliation",
+          "key": "key.keyboard.l",
+          "defaultKey": "key.keyboard.j",
+          "priority": 0
+        },
+        {
+          "name": "key.villagerretaliation.quick_command",
+          "action": "Party Quick Command",
+          "category": "key.categories.villagerretaliation",
+          "categoryName": "Villager Retaliation",
+          "key": "key.keyboard.right.alt",
+          "defaultKey": "key.keyboard.left.alt",
+          "priority": 0
+        },
+        {
+          "name": "key.villagerretaliation.toggle_blueprint_placement_lock",
+          "action": "Toggle Blueprint Placement Lock",
+          "category": "key.categories.villagerretaliation",
+          "categoryName": "Villager Retaliation",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.villagerretaliation.toggle_quest_tracker",
+          "action": "Toggle Quest Tracker",
+          "category": "key.categories.villagerretaliation",
+          "categoryName": "Villager Retaliation",
+          "key": "key.keyboard.backslash",
+          "defaultKey": "key.keyboard.k",
+          "priority": 0
+        },
+        {
+          "name": "key.villagerretaliation.toggle_villager_name_tags",
+          "action": "Toggle Villager Name Tags",
+          "category": "key.categories.villagerretaliation",
+          "categoryName": "Villager Retaliation",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.aero_cam_sync.add_mainhand_item_client",
+          "action": "Добавить/убрать предмет в руке из списка",
+          "category": "key.category.aero_cam_sync",
+          "categoryName": "Aeronautics Camera Sync",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.aero_cam_sync.open_config",
+          "action": "Открыть настройки мода",
+          "category": "key.category.aero_cam_sync",
+          "categoryName": "Aeronautics Camera Sync",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.aero_cam_sync.toggle",
+          "action": "Переключить наклон камеры",
+          "category": "key.category.aero_cam_sync",
+          "categoryName": "Aeronautics Camera Sync",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.i",
+          "priority": 0
+        },
+        {
+          "name": "key.parcool.enable",
+          "action": "Enable/Disable ParCool",
+          "category": "key.category.parcool",
+          "categoryName": "ПарКрут",
+          "key": "key.keyboard.p",
+          "defaultKey": "key.keyboard.p",
+          "priority": 0
+        },
+        {
+          "name": "key.parcool.fast_move",
+          "action": "Fast Run / Fast Swim",
+          "category": "key.category.parcool",
+          "categoryName": "ПарКрут",
+          "key": "key.keyboard.left.control",
+          "defaultKey": "key.keyboard.left.control",
+          "priority": 0
+        },
+        {
+          "name": "key.parcool.open_setting_skilltree",
+          "action": "Setting / Skilltree",
+          "category": "key.category.parcool",
+          "categoryName": "ПарКрут",
+          "key": "key.keyboard.p",
+          "defaultKey": "key.keyboard.p",
+          "priority": 0
+        },
+        {
+          "name": "key.parcool.horizontal_wall_run",
+          "action": "Бег по стене",
+          "category": "key.category.parcool",
+          "categoryName": "ПарКрут",
+          "key": "key.keyboard.r",
+          "defaultKey": "key.keyboard.r",
+          "priority": 0
+        },
+        {
+          "name": "key.parcool.crawl",
+          "action": "Ползти",
+          "category": "key.category.parcool",
+          "categoryName": "ПарКрут",
+          "key": "key.keyboard.c",
+          "defaultKey": "key.keyboard.c",
+          "priority": 0
+        },
+        {
+          "name": "key.parcool.breakfall",
+          "action": "Приземлиться",
+          "category": "key.category.parcool",
+          "categoryName": "ПарКрут",
+          "key": "key.keyboard.r",
+          "defaultKey": "key.keyboard.r",
+          "priority": 0
+        },
+        {
+          "name": "key.parcool.hang",
+          "action": "Свисать / Исп. зиплайн",
+          "category": "key.category.parcool",
+          "categoryName": "ПарКрут",
+          "key": "key.mouse.right",
+          "defaultKey": "key.mouse.right",
+          "priority": 0
+        },
+        {
+          "name": "key.parcool.hide_in_block",
+          "action": "Скрыться в блоке",
+          "category": "key.category.parcool",
+          "categoryName": "ПарКрут",
+          "key": "key.keyboard.c",
+          "defaultKey": "key.keyboard.c",
+          "priority": 0
+        },
+        {
+          "name": "key.parcool.slide_down",
+          "action": "Соскальзывать",
+          "category": "key.category.parcool",
+          "categoryName": "ПарКрут",
+          "key": "key.mouse.right",
+          "defaultKey": "key.mouse.right",
+          "priority": 0
+        },
+        {
+          "name": "key.parcool.dodge",
+          "action": "Уклониться",
+          "category": "key.category.parcool",
+          "categoryName": "ПарКрут",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.r",
+          "priority": 0
+        },
+        {
+          "name": "key.resolutionscaler.upscale",
+          "action": "Апскейл (Shift)",
+          "category": "key.category.resolutionscaler.hotkeys",
+          "categoryName": "GGTU",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.u",
+          "priority": 0
+        },
+        {
+          "name": "key.resolutionscaler.frameGen",
+          "action": "Генерация кадров (Shift)",
+          "category": "key.category.resolutionscaler.hotkeys",
+          "categoryName": "GGTU",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.g",
+          "priority": 0
+        },
+        {
+          "name": "key.unbound.ship_autopilot",
+          "action": "Автопилот корабля",
+          "category": "key.category.unbound.main",
+          "categoryName": "Unbound",
+          "key": "key.keyboard.period",
+          "defaultKey": "key.keyboard.period",
+          "priority": 0
+        },
+        {
+          "name": "key.unbound.journal_map",
+          "action": "Журнал: полотно пути на весь экран",
+          "category": "key.category.unbound.main",
+          "categoryName": "Unbound",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.m",
+          "priority": 0
+        },
+        {
+          "name": "key.unbound.quests",
+          "action": "Задания аборигенов",
+          "category": "key.category.unbound.main",
+          "categoryName": "Unbound",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.f7",
+          "priority": 0
+        },
+        {
+          "name": "key.unbound.ship_map",
+          "action": "Корабль: карта системы",
+          "category": "key.category.unbound.main",
+          "categoryName": "Unbound",
+          "key": "key.keyboard.f8",
+          "defaultKey": "key.keyboard.f8",
+          "priority": 0
+        },
+        {
+          "name": "key.unbound.ship_zoom",
+          "action": "Корабль: прицел-зум (держать)",
+          "category": "key.category.unbound.main",
+          "categoryName": "Unbound",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.unbound.ship_jettison",
+          "action": "Корабль: сброс массы в эргосферу",
+          "category": "key.category.unbound.main",
+          "categoryName": "Unbound",
+          "key": "key.keyboard.apostrophe",
+          "defaultKey": "key.keyboard.apostrophe",
+          "priority": 0
+        },
+        {
+          "name": "key.unbound.ship_marks",
+          "action": "Корабль: сменить метки на небе",
+          "category": "key.category.unbound.main",
+          "categoryName": "Unbound",
+          "key": "key.keyboard.f10",
+          "defaultKey": "key.keyboard.f10",
+          "priority": 0
+        },
+        {
+          "name": "key.unbound.ship_beam",
+          "action": "Луч добычи корабля (держать)",
+          "category": "key.category.unbound.main",
+          "categoryName": "Unbound",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.left.alt",
+          "priority": 0
+        },
+        {
+          "name": "key.unbound.multitool",
+          "action": "Мультитул: колесо режимов",
+          "category": "key.category.unbound.main",
+          "categoryName": "Unbound",
+          "key": "key.keyboard.z",
+          "defaultKey": "key.keyboard.z",
+          "priority": 0
+        },
+        {
+          "name": "key.unbound.ship_aboard",
+          "action": "На борт корабля",
+          "category": "key.category.unbound.main",
+          "categoryName": "Unbound",
+          "key": "key.keyboard.semicolon",
+          "defaultKey": "key.keyboard.semicolon",
+          "priority": 0
+        },
+        {
+          "name": "key.unbound.pack",
+          "action": "Открыть ранец",
+          "category": "key.category.unbound.main",
+          "categoryName": "Unbound",
+          "key": "key.keyboard.f9",
+          "defaultKey": "key.keyboard.f9",
+          "priority": 0
+        },
+        {
+          "name": "key.unbound.freighter_call",
+          "action": "Позвать грузовое судно",
+          "category": "key.category.unbound.main",
+          "categoryName": "Unbound",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.unbound.ship_jump",
+          "action": "Прыжок корабля",
+          "category": "key.category.unbound.main",
+          "categoryName": "Unbound",
+          "key": "key.keyboard.grave.accent",
+          "defaultKey": "key.keyboard.grave.accent",
+          "priority": 0
+        },
+        {
+          "name": "key.unbound.ship_scan",
+          "action": "Сканер корабля",
+          "category": "key.category.unbound.main",
+          "categoryName": "Unbound",
+          "key": "key.keyboard.comma",
+          "defaultKey": "key.keyboard.comma",
+          "priority": 0
+        },
+        {
+          "name": "key.unbound.gear",
+          "action": "Подробности снаряжения (держать)",
+          "category": "key.category.unbound.main",
+          "categoryName": "Unbound",
+          "key": "key.keyboard.g",
+          "defaultKey": "key.keyboard.g",
+          "priority": -1
+        },
+        {
+          "name": "key.unbound.hint",
+          "action": "Попросить у телескопа подсказку",
+          "category": "key.category.unbound.main",
+          "categoryName": "Unbound",
+          "key": "key.keyboard.h",
+          "defaultKey": "key.keyboard.h",
+          "priority": -1
+        },
+        {
+          "name": "key.createbigcannons.pitch_mode",
+          "action": "Изменить режим наведения/движения",
+          "category": "key.createbigcannons.category",
+          "categoryName": "Create: Big cannons",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.c",
+          "priority": 0
+        },
+        {
+          "name": "key.createbigcannons.fire_controlled_cannon",
+          "action": "Управление огнём пушки",
+          "category": "key.createbigcannons.category",
+          "categoryName": "Create: Big cannons",
+          "key": "key.mouse.left",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "key.curios.open.desc",
+          "action": "Открыть/Закрыть инвентарь Curios",
+          "category": "key.curios.category",
+          "categoryName": "Curios",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.g",
+          "priority": 0
+        },
+        {
+          "name": "key.guideme.guide",
+          "action": "Open Guide for Items",
+          "category": "key.guideme.category",
+          "categoryName": "GuideME",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.g",
+          "priority": 0
+        },
+        {
+          "name": "key.modernfix.config",
+          "action": "Открыть экран настройки",
+          "category": "key.modernfix",
+          "categoryName": "ModernFix",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "keybind.advancedperipherals.glasses_hotkey",
+          "action": "Быстрая клавиша умных очков",
+          "category": "keybind.advancedperipherals.category",
+          "categoryName": "Advanced Peripherals",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.g",
+          "priority": 0
+        },
+        {
+          "name": "keybind.advancedperipherals.description",
+          "action": "Показать описание",
+          "category": "keybind.advancedperipherals.category",
+          "categoryName": "Advanced Peripherals",
+          "key": "key.keyboard.left.control",
+          "defaultKey": "key.keyboard.left.control",
+          "priority": 0
+        },
+        {
+          "name": "key.jade.narrate",
+          "action": "Комментатор",
+          "category": "modmenu.nameTranslation.jade",
+          "categoryName": "Jade",
+          "key": "key.keyboard.keypad.5",
+          "defaultKey": "key.keyboard.keypad.5",
+          "priority": 0
+        },
+        {
+          "name": "key.jade.config",
+          "action": "Открыть настройки",
+          "category": "modmenu.nameTranslation.jade",
+          "categoryName": "Jade",
+          "key": "key.keyboard.keypad.0",
+          "defaultKey": "key.keyboard.keypad.0",
+          "priority": 0
+        },
+        {
+          "name": "key.jade.toggle_liquid",
+          "action": "Переключить жидкости",
+          "category": "modmenu.nameTranslation.jade",
+          "categoryName": "Jade",
+          "key": "key.keyboard.keypad.2",
+          "defaultKey": "key.keyboard.keypad.2",
+          "priority": 0
+        },
+        {
+          "name": "key.jade.show_overlay",
+          "action": "Показать наложение",
+          "category": "modmenu.nameTranslation.jade",
+          "categoryName": "Jade",
+          "key": "key.keyboard.keypad.1",
+          "defaultKey": "key.keyboard.keypad.1",
+          "priority": 0
+        },
+        {
+          "name": "key.jade.show_details",
+          "action": "Показать подробности",
+          "category": "modmenu.nameTranslation.jade",
+          "categoryName": "Jade",
+          "key": "key.keyboard.left.shift",
+          "defaultKey": "key.keyboard.left.shift",
+          "priority": 0
+        },
+        {
+          "name": "key.jade.show_uses",
+          "action": "Показать применения",
+          "category": "modmenu.nameTranslation.jade",
+          "categoryName": "Jade",
+          "key": "key.keyboard.keypad.4",
+          "defaultKey": "key.keyboard.keypad.4",
+          "priority": 0
+        },
+        {
+          "name": "key.jade.show_recipes",
+          "action": "Показать рецепты",
+          "category": "modmenu.nameTranslation.jade",
+          "categoryName": "Jade",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.keypad.3",
+          "priority": 0
+        },
+        {
+          "name": "supplementaries.keybind.quiver",
+          "action": "Колчан",
+          "category": "supplementaries.gui.controls",
+          "categoryName": "Supplementaries",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.v",
+          "priority": 0
+        },
+        {
+          "name": "key.entityculling.toggle",
+          "action": "Переключить отсечение (отладка)",
+          "category": "text.entityculling.title",
+          "categoryName": "EntityCulling",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        }
+      ],
+      "combos": []
+    }
+  ],
+  "priorities": {
+    "key.explosionoverhaul.accept_scan": 0,
+    "key.punchy_moves.camera_toggle_v": 0,
+    "key.scguns.reload": 1,
+    "create_mobile_packages.keyinfo.open_portable_stock_ticker": 1,
+    "key.unbound.hint": -1,
+    "key.parcool.hide_in_block": 0,
+    "key.tentaworks.grab": 1,
+    "powergrid.keyinfo.pick_component": 0,
+    "key.unbound.gear": -1,
+    "key.scguns.unload": 1
+  },
+  "conflictIgnored": [
+    "key.explosionoverhaul.accept_scan",
+    "key.explosionoverhaul.decline_scan",
+    "key.explosionoverhaul.info_scan",
+    "simulated.keyinfo.rotate_mode",
+    "key.ponder.ponder",
+    "powergrid.keyinfo.place_trace",
+    "key.jei.showUses",
+    "key.punchy.inspect",
+    "powergrid.keyinfo.pick_component",
+    "powergrid.keyinfo.delete_area",
+    "key.betterinventory.open_vanilla_inventory",
+    "key.betterinventory.mark_safe_entity",
+    "key.unbound.gear",
+    "key.unbound.hint",
+    "key.ae2.mouse_wheel_item_modifier",
+    "create.keyinfo.shift_modifier",
+    "key.aeroworks.joystick.free_camera",
+    "key.jade.show_details",
+    "key.relics.research_relic",
+    "key.ae2.part_placement_opposite",
+    "create.keyinfo.ctrl_modifier",
+    "powergrid.keyinfo.alternate_wire_placement",
+    "key.parcool.fast_move",
+    "keyinfo.copycats.fill_copycat",
+    "create.keyinfo.alt_modifier",
+    "create.keyinfo.toolmenu",
+    "create.keyinfo.toolbelt",
+    "powergrid.keyinfo.switch_layer",
+    "key.parcool.hide_in_block",
+    "powergrid.keyinfo.rotate_component",
+    "key.parcool.breakfall",
+    "key.parcool.horizontal_wall_run",
+    "key.hackersandslashers.ultimate",
+    "key.createbigcannons.fire_controlled_cannon",
+    "key.inventoryessentials.screen_bulk_drop",
+    "key.inventoryessentials.single_transfer",
+    "key.hackersandslashers.parry",
+    "key.parcool.hang",
+    "key.parcool.slide_down"
+  ]
+}

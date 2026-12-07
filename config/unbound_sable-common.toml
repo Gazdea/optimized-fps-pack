@@ -1,0 +1,59 @@
+[travel]
+	#Master switch for the world-to-world travel mechanic.
+	enabled = true
+	#Altitude (blocks) at which a sub-level leaves its surface world for space.
+	# Default: 1000.0
+	# Range: 0.0 ~ 1000000.0
+	exitHeight = 1000.0
+	#Gap (blocks) between the lowest part of the sub-level and the ground on landing.
+	# Default: 12.0
+	# Range: 0.0 ~ 4096.0
+	arrivalClearance = 12.0
+	#Fallback landing offset above the surface when the ground height is unknown.
+	# Default: 110
+	# Range: 0 ~ 4096
+	arrivalMinY = 110
+	#Ticks to wait after a transfer before this sub-level may transfer again.
+	# Default: 10
+	# Range: 0 ~ 200
+	transferCooldownTicks = 10
+	#Clear accumulated fall distance for moved entities.
+	disableFallDamage = true
+	#Automatically enable travel for any sub-level a player is standing on, so hand-built / other-mod constructions work without /unbound_sable assemble.
+	autoTrackRidden = true
+	#Keep a player attached to the construction they log out on: a relog puts them back on the deck at the same place, instead of at a stale world coordinate left behind when the construction moved or changed plot slot. Sable's own relog anchor is dropped by this mod's transfers (spec 27.11); this is the replacement. Diagnostic-free, and a no-op for a player who logs out on the ground.
+	relogAnchor = true
+	#With relogAnchor on: if a player logs out drifting loose in a space world (not standing on anything), put them back on the last construction they stood on, so they are not stranded in the void once it has moved away. Off restricts re-anchoring to logging out while actually on the construction.
+	relogRescueInSpace = true
+	#Zero a body's velocity when it enters space. Space has zero gravity in this pack, so any leftover velocity would drift forever and eventually trip Sable's extreme-Y removal; parking keeps the construction where it arrived (spec 13.3).
+	parkInSpace = true
+	#When returning from space, place the construction high in the sky at arrivalAltitude instead of on the ground. Keep arrivalAltitude below exitHeight so the return does not immediately relaunch. Disable to land directly on the surface.
+	landAtAltitude = true
+	#Absolute world Y for the lowest block of the construction when returning from space with landAtAltitude enabled (never below the surface-safe height).
+	# Default: 800.0
+	# Range: -64.0 ~ 1000000.0
+	arrivalAltitude = 800.0
+
+[skyFade]
+	#Client-only: darken the sky of a surface world as a construction climbs, so the stars come out and the ascent into Unbound orbit reads visually (spec 19.8). Applies to the overworld and to every Unbound body with an atmosphere; airless surfaces keep their own sky. Reproduces the look Unbound gives its own ships; off leaves the sky vanilla.
+	enabled = true
+	#Altitude (blocks) at which the sky starts to darken. Below this the sky is unchanged.
+	# Default: 500.0
+	# Range: -64.0 ~ 1000000.0
+	startY = 500.0
+	#Altitude (blocks) at which the sky is fully black and the stars are fully out. Keep it at or below travel.exitHeight, so the sky is already dark when the construction transfers to orbit at exitHeight.
+	# Default: 900.0
+	# Range: -64.0 ~ 1000000.0
+	fullY = 900.0
+
+[diagnostics]
+	#Client-only: if the game stops ticking for 20 seconds (the window is frozen), write a thread dump to logs/sabletravel-stall-<time>.txt. The dump names the thread and the exact line that is stuck, which is the only way to tell a deadlock from an endless loop or from GC thrash. Diagnostic only: it changes nothing in the game and can be switched off.
+	stallWatchdog = true
+
+[compat]
+	#Client-only: Sound Physics Remastered casts a ray from every sound to the listener to work out occlusion. While a construction transfers between dimensions the listener position is briefly unusable, the mod's own distance check passes, and the ray runs for millions of blocks; the sound engine thread walks it for minutes at 100% CPU while the render thread waits inside SoundEngine#play, so the window freezes with no crash (spec 27.7). This guard treats a non-finite or over-long ray as 'nothing in the way'. Keep it on.
+	soundPhysicsRayGuard = true
+	#Longest Sound Physics ray (blocks) that is still walked. 512 is the mod's own default sound processing distance, so audible sounds are unaffected.
+	# Default: 512.0
+	# Range: 16.0 ~ 1000000.0
+	soundPhysicsMaxRayDistance = 512.0

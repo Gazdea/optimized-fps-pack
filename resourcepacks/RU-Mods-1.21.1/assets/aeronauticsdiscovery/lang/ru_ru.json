@@ -1,0 +1,23 @@
+{
+  "bridge.aeronauticsdiscovery.cannot_place": "Нельзя размещать блоки на мосту",
+  "bridge.aeronauticsdiscovery.full": "Мост заполнен",
+  "entity.aeronauticsdiscovery.kelp_glue": "Клей из водорослей",
+  "entity.aeronauticsdiscovery.pillager_aviator": "Разбойник-авиатор",
+  "entity.aeronauticsdiscovery.soaring_trader": "Парящий торговец",
+  "filled_map.aeronauticsdiscovery.ancient_city": "Карта Древнего города",
+  "filled_map.aeronauticsdiscovery.desert_pyramid": "Карта Пирамиды в пустыне",
+  "filled_map.aeronauticsdiscovery.igloo": "Карта Иглу",
+  "filled_map.aeronauticsdiscovery.jungle_temple": "Карта Храма джунглей",
+  "filled_map.aeronauticsdiscovery.mineshaft": "Карта Шахты",
+  "filled_map.aeronauticsdiscovery.trail_ruins": "Карта Руин тропы",
+  "filled_map.village_desert": "Карта пустынной деревни",
+  "filled_map.village_plains": "Карта равнинной деревни",
+  "filled_map.village_savanna": "Карта саванной деревни",
+  "filled_map.village_snowy": "Карта заснеженной деревни",
+  "filled_map.village_taiga": "Карта таёжной деревни",
+  "item.aeronauticsdiscovery.creative_pin": "Творческий зажим",
+  "item.aeronauticsdiscovery.kelp_glue": "Клей из водорослей",
+  "item.aeronauticsdiscovery.pillager_aviator_spawn_egg": "Яйцо призыва Разбойника-авиатора",
+  "item.aeronauticsdiscovery.soaring_trader_spawn_egg": "Яйцо призыва Парящего торговца",
+  "itemGroup.aeronauticsdiscovery.main": "Create Aeronautics: Открытие"
+}

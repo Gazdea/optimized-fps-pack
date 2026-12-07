@@ -1,0 +1,8 @@
+{
+  "gui.emi_create_schematics.clipboard.favourite": "Перенести все предметы в Избранное EMI",
+  "gui.emi_create_schematics.clipboard.recipe_tree": "Открыть дерево рецептов EMI из этого буфера обмена",
+  "gui.emi_create_schematics.clipboard.tree_empty": "В этом буфере обмена не найдено неотмеченных требований к предметам",
+  "gui.emi_create_schematics.clipboard.tree_more": "+ещё %s",
+  "gui.emi_create_schematics.clipboard.tree_output": "Материалы схемы",
+  "gui.emi_create_schematics.clipboard.tree_recipe": "Список проверки буфера обмена"
+}

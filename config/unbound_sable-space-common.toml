@@ -1,0 +1,65 @@
+[voidSea]
+	#Master switch for the void sea: a soft floor far below the world. Without it, a construction that falls out of its dimension just keeps falling until Sable deletes it; with it, the construction is slowed down and parked on the surface instead.
+	enabled = true
+	#Keep the sea to Unbound's space dimensions only (solar system, interstellar). Turn this off to let it act in every dimension. Keep it on: the sea is a floor for the void of space, and its surface is an absolute height (-50 by default). In a dimension that has terrain that height sits inside the world - the overworld floor is -64 - so every construction in a deep cave or below y = -42 would be treated as submerged: damped, slowed down and lifted back up. That is exactly the 'brake is always on' effect, so planets and the overworld are excluded by default.
+	spaceOnly = true
+	#Dimensions the sea exists in, as resource locations (e.g. "unbound:solar_system"). An empty list means every dimension allowed by spaceOnly: the sea sits below the world in each of them, so it only ever catches constructions that fell out of it.
+	dimensions = []
+	#World Y of the sea surface, in every dimension it applies to. It is an absolute height, not a distance from Sable's sub-level removal height (sable-common.toml, sub_level_remove_min, default -10000): at the default -50 the sea is far above that floor, so a construction parked on it can never be deleted. Keep it above sub_level_remove_min.
+	# Default: -50.0
+	# Range: -1000000.0 ~ 1000000.0
+	seaY = -50.0
+	#How far (blocks) BELOW the surface the sea reaches. A construction this deep is slowed down and pushed back up. Below the band only downward-moving constructions are rescued; parked lower orbits and upward travel are left alone.
+	# Default: 80.0
+	# Range: 1.0 ~ 100000.0
+	band = 80.0
+	#How far (blocks) ABOVE the surface the sea still pulls a construction back down. Deliberately much smaller than band: it exists only so that a construction which bobs up out of the sea in zero gravity settles back onto it instead of drifting away. Keep it small when the surface sits inside a world that has terrain, because the pull reaches this far up.
+	# Default: 8.0
+	# Range: 0.0 ~ 100000.0
+	surfaceAdhesion = 8.0
+	#Linear damping rate [1/s] inside the sea. A construction's velocity decays as exp(-rate * t): 2.0 removes about 86% of it per second.
+	# Default: 2.0
+	# Range: 0.0 ~ 100.0
+	linearDrag = 2.0
+	#Same, but for the construction's spin. Keep it lower than linearDrag if the sea should not stop rotation as quickly.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	angularDrag = 1.0
+	#Acceleration [m/s^2] the sea applies per block of displacement from its surface, signed: below the surface it pushes up, within surfaceAdhesion above it, pulls back down. This is what makes a construction settle on the surface instead of drifting away in zero-gravity space.
+	# Default: 1.0
+	# Range: 0.0 ~ 1000.0
+	buoyancyPerBlock = 1.0
+	#Hard cap [m/s^2] on the buoyancy acceleration, for stability when a construction is far from the surface.
+	# Default: 60.0
+	# Range: 0.0 ~ 100000.0
+	maximumBuoyancyAcceleration = 60.0
+	#Hard cap on the fraction of velocity the sea removes in a single physics sub-step. 0.25 means at most a quarter of the velocity per sub-step.
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	maximumDampingPerStep = 0.25
+	#If a construction still ends up this far (blocks) below the surface - it arrived far too fast for buoyancy and drag to stop it - it is lifted back to the surface and stopped outright. Outside the damping band this applies only while descending, so stationary lower orbits are preserved. Zero disables rescue.
+	# Default: 25.0
+	# Range: 0.0 ~ 100000.0
+	rescueDepth = 25.0
+	#How far (blocks) above the surface a rescued construction is parked.
+	# Default: 2.0
+	# Range: 0.0 ~ 100000.0
+	rescueLift = 2.0
+
+[spaceWalk]
+	#Master switch for space walk: in open space, where Unbound makes the player weightless, keep the player aloft and let them fly slowly instead of drifting downwards forever. Only applies to a free-floating player - never to one riding a construction, standing on one, or standing on any solid ground.
+	enabled = true
+	#Flying speed while in space walk. Vanilla creative flight uses 0.05; the default here is deliberately slow, so the player moves with control rather than darting about.
+	# Default: 0.02
+	# Range: 0.001 ~ 1.0
+	flyingSpeed = 0.02
+
+[spacesuitHelmet]
+	#Scan radius [blocks] of the spacesuit helmet's scanner. A ship's scanner uses its own module range (200 blocks at minimum); the helmet is a hand instrument, so the default sits in the same order of magnitude. The server owns this: the client only asks for a pulse.
+	# Default: 512.0
+	# Range: 64.0 ~ 4096.0
+	scanRange = 512.0
+	#Minimum number of ticks between two helmet scan pulses (20 ticks = 1 s). Unbound's ship scanner allows one pulse per 160 ticks; the helmet uses the same cadence so it cannot be used as a faster scanner than a ship.
+	# Default: 160
+	# Range: 20 ~ 2400
+	scanCooldownTicks = 160

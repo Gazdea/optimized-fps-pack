@@ -1,0 +1,13 @@
+filename = "collapsible_groups-neoforge-1.21.1-2.0.0-beta6.jar"
+name = "Collapsible Groups (JEI/EMI)"
+side = "client"
+
+[download]
+hash-format = "sha512"
+hash = "869ef8ec97d5fb2983e73bdd5d55a1ca70a763b0bcc8ff90da798c0ea80a8cd5abf2b5fcae8042b9d29e631850cfb2daabe108c9093ea84f7cda361330381d37"
+mode = "url"
+url = "https://edge.forgecdn.net/files/9409/182/collapsible_groups-neoforge-1.21.1-2.0.0-beta6.jar"
+
+[update.curseforge]
+file-id = 9409182
+project-id = 1495382

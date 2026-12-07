@@ -1,0 +1,13 @@
+filename = "ccgamepads-1.0.2-neoforge-1.21.1.jar"
+name = "CC:Gamepad"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "5a72df0fd4af81c46c5dcb94732e07ddffe2200a5d485edd3916dc35d422c96a10cbbcc09ef8566fbdf4037ef3d6cf3704a55e8a67a7ec99ecfee1759d12681f"
+mode = "url"
+url = "https://cdn.modrinth.com/data/7THR4NJq/versions/wLhVo4FM/ccgamepads-1.0.2-neoforge-1.21.1.jar"
+
+[update.modrinth]
+mod-id = "7THR4NJq"
+version = "wLhVo4FM"

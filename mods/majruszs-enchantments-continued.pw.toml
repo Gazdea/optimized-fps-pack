@@ -1,0 +1,13 @@
+filename = "majruszs-enchantments-neoforge-1.21.1-1.0.1.jar"
+name = "Majrusz's Enchantments Continued"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "f4054554c8edfc19068120fcef547d5e3f9e0feb11ad317b90868c172d15932464b737f7daf7543f95c1bd0ccaa54fee6ba3a4e828ee9e4767b8b52cd7d3d522"
+mode = "url"
+url = "https://edge.forgecdn.net/files/9815/725/majruszs-enchantments-neoforge-1.21.1-1.0.1.jar"
+
+[update.curseforge]
+file-id = 9815725
+project-id = 1764434

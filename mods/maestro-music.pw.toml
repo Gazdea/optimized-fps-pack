@@ -1,0 +1,13 @@
+filename = "maestro-neoforge-1.21.1-4.0.1.jar"
+name = "Maestro"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "9dd821b16b1f309b4f1a27c1c5371d19cbb0d602edcbdddc0550bbe15379491c2576c367113fd2cd5d33d2e4d7572a339c4f70d9b5fff42db5a24930960839df"
+mode = "url"
+url = "https://cdn.modrinth.com/data/jcZX6rvP/versions/85LSJqgv/maestro-neoforge-1.21.1-4.0.1.jar"
+
+[update.modrinth]
+mod-id = "jcZX6rvP"
+version = "85LSJqgv"
