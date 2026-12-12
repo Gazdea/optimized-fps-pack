@@ -1,0 +1,13 @@
+filename = "dynamicwaters-14.1.0-neoforge+1.21.1.jar"
+name = "Dynamic Waters: Realistic Flowing Rivers"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "b5fe25f07439736e8fd120c8bdff1fe57cc139e2bd98ff80c5e6122c2a60f6b0025c1b38da9b344af1b5064b03d10313e815c0997e0999645ff2153cde3023fd"
+mode = "url"
+url = "https://cdn.modrinth.com/data/wL4lvEci/versions/17rybxlY/dynamicwaters-14.1.0-neoforge%2B1.21.1.jar"
+
+[update.modrinth]
+mod-id = "wL4lvEci"
+version = "17rybxlY"

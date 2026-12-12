@@ -11,6 +11,24 @@
 	#front (#c:tools/paxel). Empty by default, so every tool is allowed; a server that finds paxels
 	#too strong on the belt lists them here. Tools already on a belt stay there and keep working.
 	blockedBeltTools = []
+	#Enchantments that keep an item through death in this mod's slots, as a soulbound enchantment does
+	#in the inventory, besides those in the enchantment tag betterinventory:soulbound (the soulbound
+	#enchantments of Corail Tombstone, Soulbound Enchantment and Soulbound, each there when its mod
+	#is). Enchantment ids, like tombstone:soulbound. Curse of Vanishing still destroys what has it.
+	soulboundEnchantments = []
+	#Backpacks, the Tool Belt, Armor Pack, Quiver and Jukebox Upgrade, and the upgrades take those
+	#soulbound enchantments at an anvil. A soulbound backpack keeps its pages and upgrades through
+	#death, a soulbound piece of gear what it holds. Off: they no longer take them (enchantments
+	#already on stay).
+	soulboundGear = true
+	#The Tool Belt's shears and flint and steel work from empty hands: a right click on a mob that is
+	#ready to be sheared shears it; sneaking, a right click on a pumpkin carves it, on a full hive takes
+	#its honeycomb, on a campfire, a candle or an empty Nether portal frame lights it; and a tripwire
+	#broken is disarmed. Off: the belt's shears and flint and steel only break blocks.
+	beltUses = true
+	#More items the Book Pouch takes besides books, written books, guide books and the items of the
+	#item tag betterinventory:book_pouch: item ids (minecraft:map) or item tags with a # in front.
+	bookPouchItems = []
 
 [tabs]
 	#Tabs need a backpack: one page tab per backpack level (five at level 5), and the three
@@ -68,6 +86,14 @@
 	#Hoppers and pipes reach into a placed backpack: they take from and put into every page its
 	#level opens, and a comparator reads how full it is. Off: a placed backpack is shut to them.
 	backpackHoppers = true
+	#The Book Pouch and its slot (under the jukebox upgrade's): it holds the guide books a modpack hands
+	#out, read with a right click from a tab of its own under the jukebox tab. Off: there is no book
+	#pouch; the books in a worn one come back to the inventory, and the pouch after them.
+	bookPouch = true
+	#The Arcane Workbench Upgrade, with Thaumaturge: in the crafting-upgrade slot it makes the crafting
+	#panel an arcane workbench, its crystal and wand slots beside the grid. Off: none can be made, and
+	#one already made is a plain 3x3 crafting upgrade.
+	arcaneWorkbenchUpgrade = true
 
 [hotbar]
 	#A second hotbar: a second row behind your hotbar, standing up over its top edge so you
@@ -89,3 +115,39 @@
 	#holds nothing but boots then swaps the boots, and the worn helmet, chestplate and
 	#leggings stay on. Pressing the key again still puts everything back.
 	swapEmptySlots = true
+
+[pages]
+	#The size of each backpack page, rows x columns, at most 5x9. The first entry is the first page
+	#(the one a level 1 backpack has), the second the second page, and so on; a page past the end of
+	#the list takes the last entry. A slot left out that still holds items stays usable until emptied.
+	pageSizes = ["5x9", "5x9", "5x9", "5x9", "5x9"]
+	#Backpack slots start locked and are unlocked one at a time: hold a click on a locked slot to pay
+	#for it. Unlocked slots are saved on the backpack and go wherever it goes. Items already in a
+	#locked slot stay usable until it is emptied. Off: every slot of a page is open.
+	slotUnlocking = false
+	#Slots of each page that are open from the start, row by row.
+	# Default: 9
+	# Range: 0 ~ 45
+	openSlots = 9
+	#Experience levels the first unlock of a backpack costs.
+	# Default: 1
+	# Range: 0 ~ 1000
+	unlockLevels = 1
+	#Levels added to the cost for each slot already unlocked on that backpack.
+	# Default: 1
+	# Range: 0 ~ 1000
+	unlockLevelsStep = 1
+	#The most levels one unlock costs.
+	# Default: 30
+	# Range: 0 ~ 1000
+	unlockLevelsMax = 30
+	#An item each unlock costs as well, like minecraft:diamond. Empty: none.
+	unlockItem = ""
+	#How many of that item the first unlock costs.
+	# Default: 1
+	# Range: 1 ~ 1000
+	unlockItemCount = 1
+	#Items added to the cost for each slot already unlocked on that backpack.
+	# Default: 0
+	# Range: 0 ~ 1000
+	unlockItemStep = 0

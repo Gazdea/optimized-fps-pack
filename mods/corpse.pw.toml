@@ -1,15 +1,13 @@
-filename = "corpse-neoforge-1.1.22+26.3.jar.disabled"
+filename = "corpse-neoforge-1.21.1-1.1.22.jar"
 name = "Corpse"
 side = "both"
 
 [download]
 hash-format = "sha512"
-hash = "fd12e1419f0e95fa23fe284ac0c9742107e5d3cfb4dc1bffb6241549b78c05598eb93af8b638a4d23ba28e49db649b5a83ee46036dbafce6602c76762ce1ec5a"
+hash = "22261271a46bdbbf8b27bf34304abe69561612d5c3b56947170910948426566b812b3f72153880b64a223fff5858b5ae1e8290d46deb9271ecf6dc88b0ba3f9b"
 mode = "url"
-url = "https://cdn.modrinth.com/data/WrpuIfhw/versions/OkV9zOJe/corpse-neoforge-1.1.22%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/WrpuIfhw/versions/SElnDbg1/corpse-neoforge-1.21.1-1.1.22.jar"
 
 [update.modrinth]
 mod-id = "WrpuIfhw"
-version = "OkV9zOJe"
-
-# отключён в оригинальной сборке: чтобы включить — уберите .disabled
+version = "SElnDbg1"

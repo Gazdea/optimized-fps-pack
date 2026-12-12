@@ -3,10 +3,10 @@
 	#The small button above the trash slot (same spot on either screen) flips this,
 	#so there is rarely a reason to edit it here.
 	useVanillaInventory = false
-	#Mark crafting cells your current crafting upgrade has not unlocked with an x,
-	#so it is obvious they are disabled. Turn off for a plain faint dim instead.
+	#Shade crafting cells your current crafting upgrade has not unlocked like the other
+	#slots that are not open yet. Turn off for a plain faint dim instead.
 	strongLockedSlots = true
-	#Show your active effects as a row of icons above the player view, with the name and
+	#Show your active effects as rows of icons under the player view, with the name and
 	#the time left in each one's tooltip. Turn off to not show them on this screen.
 	showEffects = true
 	#The small button above the trash slot that switches to Minecraft's own inventory, and the
@@ -34,6 +34,13 @@
 	#when the block is nowhere in your inventory, a stack of it is brought from there into
 	#your hotbar. Turn off to have Pick Block look in the inventory only, as in vanilla.
 	pickBlockFromStorage = true
+	#The key at the end of the row of tabs that opens the settings screen (what each page
+	#picks up, sorting, its name). Off: it is not there, and another mod may put a key of its
+	#own in its place (Slate: betterInventoryKey).
+	settingsKey = true
+	#The trash slot before a Trash Upgrade is in: shut, its tooltip says what opens it.
+	#Off: the slot is only there once the upgrade is in.
+	showShutTrash = true
 
 [panel]
 	#The side tabs right of the inventory choose what the panel on its left shows; clicking
@@ -49,6 +56,8 @@
 	#The accessories tab: the slots of Curios, Cosmetic Armor, the Aether, Accessories or Trinkets,
 	#whichever are installed. It is never there without one of them.
 	accessoriesTab = true
+	#The books tab, under the jukebox tab: the books of the Book Pouch.
+	booksTab = true
 
 [zoom]
 	#The item zoom tab: the panel shows the item under the pointer enlarged.

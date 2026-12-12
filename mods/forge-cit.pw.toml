@@ -1,0 +1,13 @@
+filename = "citresewn-neoforge-1.21.1-0.jar"
+name = "Forge CIT"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "3364e420baf55fcf7f671543cd2f098446f16cb315c02b52f3a23a53990d73279503a1306ed5e579bf9dded66f77222abb20cc6280b72b2958b6b69f4e732552"
+mode = "url"
+url = "https://edge.forgecdn.net/files/6250/427/citresewn-neoforge-1.21.1-0.jar"
+
+[update.curseforge]
+file-id = 6250427
+project-id = 912099

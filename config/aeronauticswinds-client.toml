@@ -95,7 +95,7 @@
 	#Foam on breaking crests, whitecaps and surf.
 	seaFoam = true
 	#Waves running on over low land at the beach, as over water.
-	shorelineSwash = false
+	shorelineSwash = true
 	#Spray off breaking waves and where hulls slam into the sea.
 	oceanSpray = false
 	#Waves washing over docks, jetties and other low floors by the sea.

@@ -1,6 +1,6 @@
 {
-  "fullscreenMode": "EXCLUSIVE",
-  "preferredFullscreenMode": "EXCLUSIVE",
+  "fullscreenMode": "BORDERLESS",
+  "preferredFullscreenMode": "BORDERLESS",
   "useDelayedFullscreen": true,
   "useScaledFramebuffer": true,
   "autoHideDock": false,

@@ -1,13 +1,13 @@
-filename = "betterinventory-neoforge-1.21.1-2.2.0.jar"
-name = "Better Inventory And Backpacks"
+filename = "betterinventory-neoforge-1.21.1-2.3.0.jar"
+name = "Better Inventory"
 side = "both"
 
 [download]
 hash-format = "sha512"
-hash = "d9ebb5d17e6c4dd75dfa8791120cdc98dbee0b036847511ff3a50360f4807534edf5f79423c643856dc3069f530bb1054155f344c2c18c6847955a984560de70"
+hash = "358992111e0427ab080dc0facd48ab3142264ba33bbc3a8c80d8312453940f96e750bece4c18dec9c0ef085c49e5c45714f1ba2afa31b34f44f04d8e9d1d4686"
 mode = "url"
-url = "https://edge.forgecdn.net/files/9555/179/betterinventory-neoforge-1.21.1-2.2.0.jar"
+url = "https://edge.forgecdn.net/files/10162/165/betterinventory-neoforge-1.21.1-2.3.0.jar"
 
 [update.curseforge]
-file-id = 9555179
+file-id = 10162165
 project-id = 1618019

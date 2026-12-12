@@ -1,13 +1,13 @@
-filename = "CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar"
+filename = "CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar"
 name = "CreativeCore"
 side = "both"
 
 [download]
 hash-format = "sha512"
-hash = "e1c766c221132a5ccadd4a6b6edbef1d2181eed799029cd73a7bf36a42bf55d94f228008fb15d6a28c16b955627002ddf20fa08bee2354f54a0012a5c756e5f1"
+hash = "1fe17027412d408241c834e42254077502b15aa85d48459e8193a93b79a49b8f5fb182be61b4d73a0a9c907778d0971ed483f214f37733080eebd788f3bf99a0"
 mode = "url"
-url = "https://edge.forgecdn.net/files/9949/478/CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar"
+url = "https://edge.forgecdn.net/files/10218/629/CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar"
 
 [update.curseforge]
-file-id = 9949478
+file-id = 10218629
 project-id = 257814

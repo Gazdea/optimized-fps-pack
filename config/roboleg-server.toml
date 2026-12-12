@@ -1,0 +1,215 @@
+#One-time 0.2.128 migration of the former 1 mB/tick default to 0.25 mB/tick.
+engineCoolingUpgrade0128 = true
+#One-time 0.2.160 migration of the former 0.25 mB/tick default to 0.125 mB/tick.
+engineWaterUpgrade0160 = true
+#One-time 0.2.157 migration of the former 60 s overheat default to 30 s (engines overheat twice as fast).
+engineHeatUpgrade0157 = true
+#One-time 0.2.8 migration to the requested 3-block search height; leave true after upgrade.
+searchHeightUpgrade028 = true
+#One-time 0.2.320 migration doubling the former defaults of block-built leg stress.
+builtStressUpgrade0320 = true
+#One-time 0.3.3 migration lowering the former defaults of block-built leg stress.
+builtStressUpgrade0330 = true
+
+	[engine.cooling]
+		#Cooling water mB per running engine module per tick; fractional amounts are preserved (0.25 = 5 mB/s).
+		# Default: 0.125
+		# Range: 0.01 ~ 50.0
+		engineWaterMbPerTick = 0.125
+		#Dry running time from cold to overheat, seconds.
+		# Default: 30.0
+		# Range: 5.0 ~ 600.0
+		engineOverheatSeconds = 30.0
+		#Time to lose a full heat bar without water, seconds; restart at 25%.
+		# Default: 30.0
+		# Range: 5.0 ~ 300.0
+		engineCooldownSeconds = 30.0
+
+	[engine.fuel]
+		#Fuel consumption reduction with one aligned front intake compressor.
+		# Default: 0.25
+		# Range: 0.0 ~ 0.9
+		engineCompressorFuelSaving = 0.25
+
+	[laser.cooling]
+		#Water mB consumed per emitting laser tick in 1x1 mode (20 ticks/second). Water prevents new heat; no consumption while warming or idle.
+		# Default: 5
+		# Range: 1 ~ 100
+		laserWaterNormalMbPerTick = 5
+		#Water mB consumed per emitting laser tick in 3x3 mode.
+		# Default: 10
+		# Range: 1 ~ 200
+		laserWaterWideMbPerTick = 10
+
+	[legs.power]
+		#Create stress units per RPM per Advanced Mechanical Leg. Restart the world after changing.
+		# Default: 32.0
+		# Range: 1.0 ~ 1024.0
+		stressImpact = 32.0
+		#Stress units per RPM the Limb Computer takes itself, on top of its legs.
+		# Default: 16.0
+		# Range: 0.0 ~ 1024.0
+		computerStress = 16.0
+		#Block-built legs (Limb Computer): stress units per RPM each leg takes before its weight.
+		# Default: 4.0
+		# Range: 0.0 ~ 1024.0
+		builtBaseStress = 4.0
+		#Added stress units per RPM for each unit of mass on a leg: its share of the machine plus its own segments. The total moves in steps of 4.
+		# Default: 0.12
+		# Range: 0.0 ~ 16.0
+		builtStressPerMass = 0.12
+		#Most stress units per RPM one block-built leg can take.
+		# Default: 384.0
+		# Range: 4.0 ~ 4096.0
+		builtMaxStress = 384.0
+
+	[legs.suspension]
+		#Maximum vertical support force per planted leg, N.
+		# Default: 120000.0
+		# Range: 100.0 ~ 1.0E7
+		maxSupportForce = 120000.0
+		#Vertical stiffness per effective contact mass, s^-2.
+		# Default: 100.0
+		# Range: 1.0 ~ 400.0
+		springStiffness = 100.0
+		#Vertical damping, s^-1. Angular damping is bounded by contact count and physics timestep.
+		# Default: 20.0
+		# Range: 0.0 ~ 100.0
+		springDamping = 20.0
+
+	[legs.movement]
+		#Maximum horizontal traction as a fraction of vertical support.
+		# Default: 1.25
+		# Range: 0.0 ~ 2.0
+		traction = 1.25
+		#Horizontal drive acceleration before the terrain traction limit, blocks/s^2.
+		# Default: 12.0
+		# Range: 1.0 ~ 30.0
+		driveAcceleration = 12.0
+		# Default: 10.0
+		# Range: 1.0 ~ 30.0
+		driveResponse = 10.0
+		#Synchronizer travel speed multiplier; 8 = 4.8 blocks/s requested at 64 RPM.
+		# Default: 8.0
+		# Range: 0.25 ~ 12.0
+		walkSpeedMultiplier = 8.0
+		# Default: 10.8
+		# Range: 0.5 ~ 12.0
+		maxWalkSpeed = 10.8
+		#A/D turning speed multiplier relative to the original controller.
+		# Default: 1.6
+		# Range: 0.25 ~ 3.0
+		turnSpeedMultiplier = 1.6
+
+	[legs.terrain]
+		#Search ceiling above the current chassis/last support baseline, blocks; walls/tree trunks are rejected.
+		# Default: 3.0
+		# Range: 0.25 ~ 3.0
+		maxStepHeight = 3.0
+
+	[legs.jump]
+		#Seconds the jump key is held before the machine leaps.
+		# Default: 1.0
+		# Range: 0.25 ~ 2.0
+		jumpChargeTime = 1.0
+		#Upward launch speed, blocks/s.
+		# Default: 14.0
+		# Range: 4.0 ~ 25.0
+		jumpSpeed = 14.0
+		#Sideways launch speed, as a share of the jump speed, toward the held W/A/S/D or strafe keys; 0 always jumps straight up.
+		# Default: 0.5
+		# Range: 0.0 ~ 1.0
+		jumpLeap = 0.5
+		# Default: 0.65
+		# Range: 0.15 ~ 0.75
+		jumpCrouchDepth = 0.65
+
+	[legs.gait]
+		#Adapt stride, clearance and springy running to actual chassis speed.
+		dynamicGait = true
+		#Fast gait suspension oscillation amplitude in blocks; 0 disables body bounce.
+		# Default: 0.1
+		# Range: 0.0 ~ 0.2
+		runBounceHeight = 0.1
+		#Base planted-foot travel at 4.8 blocks/s. Dynamic gait scales it within each leg's reach.
+		# Default: 2.4
+		# Range: 0.4 ~ 3.6
+		stepLength = 2.4
+		#Base foot lift during swing at 4.8 blocks/s; dynamic gait scales it with speed.
+		# Default: 0.45
+		# Range: 0.1 ~ 1.2
+		stepHeight = 0.45
+		#Fraction of the walking cycle spent lifting/carrying/planting each foot. Higher = deliberate high steps.
+		# Default: 0.35
+		# Range: 0.15 ~ 0.4
+		swingFraction = 0.35
+		#Least top speed of a block-built foot carried to its next foothold, blocks/s; a faster hip shaft and a longer leg raise it. 0 = no limit.
+		# Default: 6.0
+		# Range: 0.0 ~ 40.0
+		footSpeed = 6.0
+		#A block-built machine slows its gait and hull while a foot lags behind its step, so it walks step by step.
+		stepWait = true
+		#Most degrees a block-built pelvis turns to bring forward the side whose foot is ahead, reached when it is a whole step ahead. 0 = the pelvis stays straight.
+		# Default: 15.0
+		# Range: 0.0 ~ 45.0
+		pelvisYaw = 15.0
+		#Legs built of blocks weigh on the pace together with the hull. This is the most a walker loses on top of that for legs heavy beside its hull, as a share. 0 = leg mass does not slow it at all.
+		# Default: 0.35
+		# Range: 0.0 ~ 0.6
+		legWeightSlowdown = 0.35
+		#Most degrees a block-built pelvis tilts to raise the side whose foot is higher, reached at a full step lift; negative lowers that side. 0 = the pelvis stays level.
+		# Default: 8.0
+		# Range: -30.0 ~ 30.0
+		pelvisRoll = 8.0
+
+	[legs.stabilization]
+		#Additional roll torque while walking, following the planted-foot terrain plane. Never forces a walking pose.
+		gyroWalkingAssist = true
+		#Built-in virtual gyro: levels roll/pitch and holds heading while at least two powered feet touch terrain.
+		gyroEnabled = true
+		# Default: 14.0
+		# Range: 0.0 ~ 100.0
+		gyroStrength = 14.0
+		# Default: 7.0
+		# Range: 0.0 ~ 40.0
+		gyroDamping = 7.0
+		#Slow integral attitude trim: removes steady roll/pitch from uneven suspension loading.
+		# Default: 20.0
+		# Range: 0.0 ~ 100.0
+		gyroIntegral = 20.0
+		#Extra levelling authority while parked; gyroMaxTorque still applies.
+		# Default: 4.0
+		# Range: 1.0 ~ 8.0
+		gyroParkingBoost = 4.0
+		#Gentle artificial roll/pitch levelling on the ground while parked; never active in the air.
+		gyroLevelAssist = true
+		# Default: 8.0
+		# Range: 0.0 ~ 100.0
+		gyroYawStrength = 8.0
+		# Default: 8.0
+		# Range: 0.0 ~ 40.0
+		gyroYawDamping = 8.0
+		#Limit of gyro angular acceleration, radians/s^2.
+		# Default: 6.0
+		# Range: 0.1 ~ 40.0
+		gyroMaxAngularAcceleration = 6.0
+		#Absolute torque ceiling for one chassis gyro; more legs do not multiply its strength.
+		# Default: 5000.0
+		# Range: 1.0 ~ 1000000.0
+		gyroMaxTorque = 5000.0
+
+[wheel]
+	#Create stress units per RPM per Omnidirectional Wheel. Restart the world after changing.
+	# Default: 4.0
+	# Range: 0.0 ~ 1024.0
+	stressImpact = 4.0
+	#Top speed of an Omnidirectional Wheel, blocks/s for each RPM of its shaft; 0.0625 = 8 blocks/s at 128 RPM.
+	# Default: 0.0625
+	# Range: 0.005 ~ 0.25
+	speedPerRpm = 0.0625
+
+[diagnostics]
+	#Write walking diagnostics (gait numbers, leg fit, step trace, rest and replan notes, arm state) to the log. Off by default; turn on only to investigate a gait.
+	gaitLog = false
+	#Write what thrust joints see and answer to the log, every two seconds. Off by default; turn on only to investigate them.
+	flapLog = false

@@ -11,8 +11,8 @@ packwiz-пак. Клиенты в Prism получают обновления а
 
 1. Репозиторий на GitHub (можно приватный, но Pages для приватных требует платного плана → проще публичный).
 2. Settings → Pages → Source: `Deploy from a branch`, ветка `main`, папка `/ (root)`.
-3. Проверить `https://gazdea.github.io/optimized-fps-pack/pack.toml`.
-4. В инстансе pre-launch: `"$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://gazdea.github.io/optimized-fps-pack/pack.toml`.
+3. Проверить `https://Gazdea.github.io/optimized-fps-pack/pack.toml`.
+4. В инстансе pre-launch: `"$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://Gazdea.github.io/optimized-fps-pack/pack.toml`.
 
 ## Обновление пака
 

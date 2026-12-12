@@ -1,0 +1,13 @@
+filename = "Create_Step_Up-1.21.1-0.3.4.jar"
+name = "Create: Step Up"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "db961bd233963381dfec172df489d24a91e7266aae5937a6f98048232349334faeea324d8e5df8168c533305b1d21410b26c3f3762a285d1a8ebb16a5d67028b"
+mode = "url"
+url = "https://edge.forgecdn.net/files/10121/928/Create_Step_Up-1.21.1-0.3.4.jar"
+
+[update.curseforge]
+file-id = 10121928
+project-id = 1787736

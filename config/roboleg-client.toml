@@ -1,0 +1,32 @@
+	[rendering.legs]
+		#Visual foot interpolation duration in ticks; 0 disables smoothing.
+		# Default: 3.0
+		# Range: 0.0 ~ 8.0
+		footSmoothingTicks = 3.0
+		#Draw legs and hover pods from a world-render hook, so they stay visible when their base block is out of view. Turn off to use the ordinary block entity pass.
+		drawWithoutBase = true
+		#A shock wave where a mech's foot lands, tinted after the ground; water splashes.
+		footfallDust = true
+		#The sound of a mech's steps.
+		machineSounds = true
+		#Turns the view shaking when a mech's foot lands nearby on or off; the strength below is kept.
+		cameraShakeEnabled = true
+		#How much the view shakes when a mech's foot lands nearby, more for heavier machines; 0 turns it off.
+		# Default: 1.0
+		# Range: 0.0 ~ 2.0
+		cameraShake = 1.0
+
+	[rendering.wings]
+		#Two translucent trails behind fast strokes. Visual only.
+		afterimages = true
+		# Default: 0.25
+		# Range: 0.0 ~ 0.4
+		opacity = 0.25
+		# Default: 32
+		# Range: 8 ~ 96
+		distance = 32
+		# Default: 96
+		# Range: 1 ~ 256
+		minimumRpm = 96
+		#Draw translucent copies of the real wing instead of the simple fan volume. Costs more; far away the fan is used anyway.
+		copies = true

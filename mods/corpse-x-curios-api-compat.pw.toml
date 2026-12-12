@@ -1,15 +1,13 @@
-filename = "corpsecurioscompat-26.3-NeoForge-4.2.1.jar.disabled"
+filename = "corpsecurioscompat-1.21.1-NeoForge-4.2.1.jar"
 name = "Corpse x Curios API Compat"
 side = "both"
 
 [download]
 hash-format = "sha512"
-hash = "778cdea3f1d4671e2e138fb414f08e78e83cdafb4a25395d78d4d698c9229e89571f28c5b02d41fff5fb4d5cd8b06234556cc40a848f0e28f9ea506cb379610a"
+hash = "4f6d25bc63d3881ef77ee2adc0d5e776c85707be301b41e7a41c324389e4c9f2ccde144f5904617d2bb072016d63cc2633e0781a1b0607d6f2a6062fb7e3e848"
 mode = "url"
-url = "https://cdn.modrinth.com/data/pJGcKPh1/versions/l532IHiu/corpsecurioscompat-26.3-NeoForge-4.2.1.jar"
+url = "https://cdn.modrinth.com/data/pJGcKPh1/versions/hTWoiitP/corpsecurioscompat-1.21.1-NeoForge-4.2.1.jar"
 
 [update.modrinth]
 mod-id = "pJGcKPh1"
-version = "l532IHiu"
-
-# отключён в оригинальной сборке: чтобы включить — уберите .disabled
+version = "hTWoiitP"
